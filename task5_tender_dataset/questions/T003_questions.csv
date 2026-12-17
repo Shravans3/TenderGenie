@@ -1,0 +1,11 @@
+tender_id,question,answer,source_page,supporting_passage
+T003,"What is the GeM bid number?","GEM/2026/B/8079635",1,"Bid Number: GEM/2026/B/8079635"
+T003,"When was the bid published?","06-11-2026",1,"Bid Date: 06-11-2026"
+T003,"What is the bid submission deadline?","27-11-2026 at 16:00",1,"Bid End Date/Time: 27-11-2026 16:00:00"
+T003,"When will the bid be opened?","28-11-2026 at 16:00",1,"Bid Opening Date/Time: 28-11-2026 16:00:00"
+T003,"What is the bid validity period?","120 days",1,"Bid Offer Validity: 120 days"
+T003,"What is the EMD amount?","INR 15,00,000","2","EMD Amount: INR 1,500,000"
+T003,"What is the required ePBG percentage?","5%","2","ePBG Percentage: 5%"
+T003,"What is the delivery location for an Indian firm?","CHESS, Hyderabad","2","For Indian firms: CIP/Delivery at CHESS Hyderabad"
+T003,"What is the liquidated damages rate for delay?","0.5% per week or part thereof, subject to a maximum of 10% of the total order value.","6","Liquidated damages: 0.5% per week or part thereof, maximum 10% of total order value."
+T003,"Within how many days must the performance security bond be submitted?","Within 30 days of the contract/supply order.","7","Performance security bond of 5% of contract value must be submitted within 30 days."

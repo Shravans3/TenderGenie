@@ -1,0 +1,11 @@
+tender_id,question,answer,source_page,supporting_passage
+T005,"What is the GeM bid number?","GEM/2026/B/8236989",1,"Bid Number: GEM/2026/B/8236989"
+T005,"What is the bid submission deadline?","07-12-2026 at 11:00",1,"Bid End Date/Time: 07-12-2026 11:00:00"
+T005,"When will the bid be opened?","08-12-2026 at 11:00",1,"Bid Opening Date/Time: 08-12-2026 11:00:00"
+T005,"What is the bid validity period?","180 days",1,"Bid Offer Validity: 180 Days"
+T005,"What is the EMD amount?","INR 11,50,000",2,"EMD Amount: INR 1150000"
+T005,"What is the required ePBG percentage?","5%",2,"ePBG Percentage: 5.00"
+T005,"What is the required ePBG duration?","62 months",3,"Duration of ePBG required: 62 months"
+T005,"What percentage of payment is released after commissioning?","100% within 15 working days, subject to successful delivery, installation, testing, commissioning, user training and satisfactory installation report.",2,"100 Per Cent Payment Post Commissioning; payment within 15 working days subject to successful completion and satisfactory installation report."
+T005,"Are MSE bidders eligible for relaxation in experience and turnover criteria?","Yes, complete relaxation, subject to applicable supporting documents.",1,"MSE Relaxation for Years Of Experience and Turnover: Yes | Complete"
+T005,"What is the delivery period specified in the tender?","Not specified in the available tender text.",2,"The available bid details specify delivery conditions and prior written confirmation of the exact location, but do not state a delivery period."

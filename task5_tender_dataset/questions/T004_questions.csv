@@ -1,0 +1,11 @@
+tender_id,question,answer,source_page,supporting_passage
+T004,"What is the GeM bid number?","GEM/2026/B/8343233",1,"Bid Number: GEM/2026/B/8343233"
+T004,"What is the bid publication date?","05-12-2026",1,"Dated: 05-12-2026"
+T004,"What is the bid submission deadline?","23-12-2026 at 15:00",1,"Bid End Date/Time: 23-12-2026 15:00:00"
+T004,"When will the bid be opened?","24-12-2026 at 15:00",1,"Bid Opening Date/Time: 24-12-2026 15:00:00"
+T004,"What is the bid validity period?","180 days",1,"Bid Offer Validity: 180 Days"
+T004,"What is the bid type?","Two Packet Bid",2,"Type of Bid: Two Packet Bid"
+T004,"Is EMD required for this tender?","No",2,"EMD Detail - Required: No"
+T004,"Is ePBG required for this tender?","No",2,"ePBG Detail - Required: No"
+T004,"What is the delivery period?","Within three months from the date of acceptance of the Purchase Order/Contract.",5,"Delivery Period: within three (3) months from the date of acceptance of the Purchase Order/Contract."
+T004,"What percentage of the contract value is paid after delivery and acceptance for an Indian firm?","90%",5,"90% of the total contract value will be released upon successful delivery and acceptance of material at INCOIS, Hyderabad."

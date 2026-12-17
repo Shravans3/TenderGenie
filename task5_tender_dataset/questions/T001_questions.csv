@@ -1,0 +1,11 @@
+tender_id,question,answer,source_page,supporting_passage
+T001,What is the GeM bid number?,GEM/2026/B/8245993,1,Bid Number: GEM/2026/B/8245993
+T001,What is the date of the bid?,06-11-2026,1,Bid Date: 06-11-2026
+T001,What is the bid submission end date and time?,04-12-2026 at 13:00,1,Bid End Date/Time: 04-12-2026 13:00
+T001,When will the bid be opened?,05-12-2026 at 13:00,1,Bid Opening Date/Time: 05-12-2026 13:00
+T001,What is the bid validity period?,180 days,1,Bid Offer Validity: 180 days
+T001,What is the Earnest Money Deposit (EMD) amount?,INR 49,500,2,EMD Amount: INR 49,500
+T001,What is the required delivery period?,4 months,2,Delivery Period: 4 months
+T001,What is the ePBG percentage?,5%,2,ePBG: 5%
+T001,Is relaxation in experience and turnover criteria available for MSE bidders?,No,2,MSE relaxation in experience and turnover criteria: No
+T001,What is the payment timeline?,Within 10 days of CRAC and submission of bills,3,100% payment within 10 days of CRAC and bills
