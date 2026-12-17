@@ -1,0 +1,17 @@
+
+services:
+  tendergenie-api:
+    build:
+      context: ..
+      dockerfile: TASK4/Dockerfile
+
+    container_name: tendergenie-api
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      MODEL_PATH: /models/best_model.pth
+
+    volumes:
+      - ../TASK2/checkpoints:/models:ro
