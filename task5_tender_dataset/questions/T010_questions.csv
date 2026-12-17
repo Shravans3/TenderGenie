@@ -1,0 +1,11 @@
+tender_id,question,answer,source_page,supporting_passage
+T010,"What is the CPPP Tender ID?","2026_NHPC_938357_1",1,"Tender ID: 2026_NHPC_938357_1"
+T010,"What is the tender reference number?","NH/TSV/CONT/MC-171/NIT-1103",1,"Tender Reference Number: NH/TSV/CONT/MC-171/NIT-1103"
+T010,"Which organisation issued this tender?","NHPC Limited, Teesta-V Power Station",1,"Organisation Chain: NHPC Limited || Teesta-V Power Station-NHPC"
+T010,"What is the estimated tender value?","INR 6,37,200",2,"Tender Value in ₹: 6,37,200"
+T010,"What is the EMD amount?","INR 13,000",2,"EMD Amount in ₹: 13,000"
+T010,"Is EMD exemption allowed?","Yes","2","EMD Exemption Allowed: Yes"
+T010,"What is the tender fee?","INR 590",2,"Tender Fee in ₹: 590"
+T010,"What is the bid validity period?","120 days",2,"Bid Validity (Days): 120"
+T010,"What is the period of work?","45 days",2,"Period Of Work (Days): 45"
+T010,"What is the bid submission deadline?","07-01-2027 at 05:30 AM",2,"Bid Submission End Date: 07-Jan-2027 05:30 AM"

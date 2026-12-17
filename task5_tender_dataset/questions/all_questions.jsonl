@@ -1,0 +1,100 @@
+{"tender_id": "T001", "question": "What is the GeM bid number?", "answer": "GEM/2026/B/8245993", "source_page": "1", "supporting_passage": "Bid Number: GEM/2026/B/8245993"}
+{"tender_id": "T001", "question": "What is the date of the bid?", "answer": "06-11-2026", "source_page": "1", "supporting_passage": "Bid Date: 06-11-2026"}
+{"tender_id": "T001", "question": "What is the bid submission end date and time?", "answer": "04-12-2026 at 13:00", "source_page": "1", "supporting_passage": "Bid End Date/Time: 04-12-2026 13:00"}
+{"tender_id": "T001", "question": "When will the bid be opened?", "answer": "05-12-2026 at 13:00", "source_page": "1", "supporting_passage": "Bid Opening Date/Time: 05-12-2026 13:00"}
+{"tender_id": "T001", "question": "What is the bid validity period?", "answer": "180 days", "source_page": "1", "supporting_passage": "Bid Offer Validity: 180 days"}
+{"tender_id": "T001", "question": "What is the Earnest Money Deposit (EMD) amount?", "answer": "INR 49", "source_page": "500", "supporting_passage": "2", "null": ["EMD Amount: INR 49", "500"]}
+{"tender_id": "T001", "question": "What is the required delivery period?", "answer": "4 months", "source_page": "2", "supporting_passage": "Delivery Period: 4 months"}
+{"tender_id": "T001", "question": "What is the ePBG percentage?", "answer": "5%", "source_page": "2", "supporting_passage": "ePBG: 5%"}
+{"tender_id": "T001", "question": "Is relaxation in experience and turnover criteria available for MSE bidders?", "answer": "No", "source_page": "2", "supporting_passage": "MSE relaxation in experience and turnover criteria: No"}
+{"tender_id": "T001", "question": "What is the payment timeline?", "answer": "Within 10 days of CRAC and submission of bills", "source_page": "3", "supporting_passage": "100% payment within 10 days of CRAC and bills"}
+{"tender_id": "T002", "question": "What is the GeM bid number?", "answer": "GEM/2026/B/8347735", "source_page": "1", "supporting_passage": "Bid Number: GEM/2026/B/8347735"}
+{"tender_id": "T002", "question": "What is the bid submission deadline?", "answer": "18-12-2026 at 14:00", "source_page": "1", "supporting_passage": "Bid End Date/Time: 18-12-2026 14:00:00"}
+{"tender_id": "T002", "question": "What is the bid opening date and time?", "answer": "19-12-2026 at 14:00", "source_page": "1", "supporting_passage": "Bid Opening Date/Time: 19-12-2026 14:00:00"}
+{"tender_id": "T002", "question": "What is the bid validity period?", "answer": "90 days", "source_page": "1", "supporting_passage": "Bid Offer Validity: 90 Days"}
+{"tender_id": "T002", "question": "Which organisation issued this tender?", "answer": "Centre for Development of Advanced Computing (C-DAC)", "source_page": "1", "supporting_passage": "Organisation Name: Centre For Development Of Advanced Computing (c-dac)"}
+{"tender_id": "T002", "question": "What is the payment condition?", "answer": "100% payment within 30 days after delivery and acceptance of items", "source_page": "2", "supporting_passage": "100% payment within 30days after delivery and acceptance of items by C-DAC(T)"}
+{"tender_id": "T002", "question": "Is EMD required for this tender?", "answer": "No", "source_page": "2", "supporting_passage": "EMD Detail - Required: No"}
+{"tender_id": "T002", "question": "Is ePBG required for this tender?", "answer": "No", "source_page": "2", "supporting_passage": "ePBG Detail - Required: No"}
+{"tender_id": "T002", "question": "Is MSE purchase preference available?", "answer": "Yes", "source_page": "3", "supporting_passage": "MSE Purchase Preference: Yes"}
+{"tender_id": "T002", "question": "What percentage of bid quantity or amount is reserved for MSE purchase preference?", "answer": "25%", "source_page": "3", "supporting_passage": "Percentage of Bid quantity/amount for MSE OEMs/Service Provider Purchase preference: 25"}
+{"tender_id": "T003", "question": "What is the GeM bid number?", "answer": "GEM/2026/B/8079635", "source_page": "1", "supporting_passage": "Bid Number: GEM/2026/B/8079635"}
+{"tender_id": "T003", "question": "When was the bid published?", "answer": "06-11-2026", "source_page": "1", "supporting_passage": "Bid Date: 06-11-2026"}
+{"tender_id": "T003", "question": "What is the bid submission deadline?", "answer": "27-11-2026 at 16:00", "source_page": "1", "supporting_passage": "Bid End Date/Time: 27-11-2026 16:00:00"}
+{"tender_id": "T003", "question": "When will the bid be opened?", "answer": "28-11-2026 at 16:00", "source_page": "1", "supporting_passage": "Bid Opening Date/Time: 28-11-2026 16:00:00"}
+{"tender_id": "T003", "question": "What is the bid validity period?", "answer": "120 days", "source_page": "1", "supporting_passage": "Bid Offer Validity: 120 days"}
+{"tender_id": "T003", "question": "What is the EMD amount?", "answer": "INR 15,00,000", "source_page": "2", "supporting_passage": "EMD Amount: INR 1,500,000"}
+{"tender_id": "T003", "question": "What is the required ePBG percentage?", "answer": "5%", "source_page": "2", "supporting_passage": "ePBG Percentage: 5%"}
+{"tender_id": "T003", "question": "What is the delivery location for an Indian firm?", "answer": "CHESS, Hyderabad", "source_page": "2", "supporting_passage": "For Indian firms: CIP/Delivery at CHESS Hyderabad"}
+{"tender_id": "T003", "question": "What is the liquidated damages rate for delay?", "answer": "0.5% per week or part thereof, subject to a maximum of 10% of the total order value.", "source_page": "6", "supporting_passage": "Liquidated damages: 0.5% per week or part thereof, maximum 10% of total order value."}
+{"tender_id": "T003", "question": "Within how many days must the performance security bond be submitted?", "answer": "Within 30 days of the contract/supply order.", "source_page": "7", "supporting_passage": "Performance security bond of 5% of contract value must be submitted within 30 days."}
+{"tender_id": "T004", "question": "What is the GeM bid number?", "answer": "GEM/2026/B/8343233", "source_page": "1", "supporting_passage": "Bid Number: GEM/2026/B/8343233"}
+{"tender_id": "T004", "question": "What is the bid publication date?", "answer": "05-12-2026", "source_page": "1", "supporting_passage": "Dated: 05-12-2026"}
+{"tender_id": "T004", "question": "What is the bid submission deadline?", "answer": "23-12-2026 at 15:00", "source_page": "1", "supporting_passage": "Bid End Date/Time: 23-12-2026 15:00:00"}
+{"tender_id": "T004", "question": "When will the bid be opened?", "answer": "24-12-2026 at 15:00", "source_page": "1", "supporting_passage": "Bid Opening Date/Time: 24-12-2026 15:00:00"}
+{"tender_id": "T004", "question": "What is the bid validity period?", "answer": "180 days", "source_page": "1", "supporting_passage": "Bid Offer Validity: 180 Days"}
+{"tender_id": "T004", "question": "What is the bid type?", "answer": "Two Packet Bid", "source_page": "2", "supporting_passage": "Type of Bid: Two Packet Bid"}
+{"tender_id": "T004", "question": "Is EMD required for this tender?", "answer": "No", "source_page": "2", "supporting_passage": "EMD Detail - Required: No"}
+{"tender_id": "T004", "question": "Is ePBG required for this tender?", "answer": "No", "source_page": "2", "supporting_passage": "ePBG Detail - Required: No"}
+{"tender_id": "T004", "question": "What is the delivery period?", "answer": "Within three months from the date of acceptance of the Purchase Order/Contract.", "source_page": "5", "supporting_passage": "Delivery Period: within three (3) months from the date of acceptance of the Purchase Order/Contract."}
+{"tender_id": "T004", "question": "What percentage of the contract value is paid after delivery and acceptance for an Indian firm?", "answer": "90%", "source_page": "5", "supporting_passage": "90% of the total contract value will be released upon successful delivery and acceptance of material at INCOIS, Hyderabad."}
+{"tender_id": "T005", "question": "What is the GeM bid number?", "answer": "GEM/2026/B/8236989", "source_page": "1", "supporting_passage": "Bid Number: GEM/2026/B/8236989"}
+{"tender_id": "T005", "question": "What is the bid submission deadline?", "answer": "07-12-2026 at 11:00", "source_page": "1", "supporting_passage": "Bid End Date/Time: 07-12-2026 11:00:00"}
+{"tender_id": "T005", "question": "When will the bid be opened?", "answer": "08-12-2026 at 11:00", "source_page": "1", "supporting_passage": "Bid Opening Date/Time: 08-12-2026 11:00:00"}
+{"tender_id": "T005", "question": "What is the bid validity period?", "answer": "180 days", "source_page": "1", "supporting_passage": "Bid Offer Validity: 180 Days"}
+{"tender_id": "T005", "question": "What is the EMD amount?", "answer": "INR 11,50,000", "source_page": "2", "supporting_passage": "EMD Amount: INR 1150000"}
+{"tender_id": "T005", "question": "What is the required ePBG percentage?", "answer": "5%", "source_page": "2", "supporting_passage": "ePBG Percentage: 5.00"}
+{"tender_id": "T005", "question": "What is the required ePBG duration?", "answer": "62 months", "source_page": "3", "supporting_passage": "Duration of ePBG required: 62 months"}
+{"tender_id": "T005", "question": "What percentage of payment is released after commissioning?", "answer": "100% within 15 working days, subject to successful delivery, installation, testing, commissioning, user training and satisfactory installation report.", "source_page": "2", "supporting_passage": "100 Per Cent Payment Post Commissioning; payment within 15 working days subject to successful completion and satisfactory installation report."}
+{"tender_id": "T005", "question": "Are MSE bidders eligible for relaxation in experience and turnover criteria?", "answer": "Yes, complete relaxation, subject to applicable supporting documents.", "source_page": "1", "supporting_passage": "MSE Relaxation for Years Of Experience and Turnover: Yes | Complete"}
+{"tender_id": "T005", "question": "What is the delivery period specified in the tender?", "answer": "Not specified in the available tender text.", "source_page": "2", "supporting_passage": "The available bid details specify delivery conditions and prior written confirmation of the exact location, but do not state a delivery period."}
+{"tender_id": "T006", "question": "What is the CPPP Tender ID?", "answer": "2026_DRDO_938243_1", "source_page": "1", "supporting_passage": "Tender ID: 2026_DRDO_938243_1"}
+{"tender_id": "T006", "question": "What is the tender reference number?", "answer": "8001/EMU/Nasik/CAMC/01/26-27", "source_page": "1", "supporting_passage": "Tender Reference Number: 8001/EMU/Nasik/CAMC/01/26-27"}
+{"tender_id": "T006", "question": "Which organisation issued this tender?", "answer": "Defence Research and Development Organisation (DRDO), Estate Management Unit (R and D), Nasik.", "source_page": "1", "supporting_passage": "Organisation Chain: Defence Research and Development Organisation... Estate Management Unit (R and D) - Nasik - DRDO"}
+{"tender_id": "T006", "question": "What is the tender value?", "answer": "INR 2,49,000", "source_page": "2", "supporting_passage": "Tender Value in ₹: 2,49,000"}
+{"tender_id": "T006", "question": "What is the EMD amount?", "answer": "INR 4,980", "source_page": "2", "supporting_passage": "EMD Amount in ₹: 4,980"}
+{"tender_id": "T006", "question": "Is EMD exemption allowed?", "answer": "No", "source_page": "2", "supporting_passage": "EMD Exemption Allowed: No"}
+{"tender_id": "T006", "question": "What is the EMD percentage?", "answer": "2.0%", "source_page": "2", "supporting_passage": "EMD Percentage: 2.0%"}
+{"tender_id": "T006", "question": "What is the bid validity period?", "answer": "120 days", "source_page": "2", "supporting_passage": "Bid Validity (Days): 120"}
+{"tender_id": "T006", "question": "What is the period of work?", "answer": "365 days", "source_page": "2", "supporting_passage": "Period Of Work (Days): 365"}
+{"tender_id": "T006", "question": "What is the bid submission deadline?", "answer": "29-12-2026 at 02:00 PM", "source_page": "3", "supporting_passage": "Bid Submission End Date: 29-Dec-2026 02:00 PM"}
+{"tender_id": "T007", "question": "What is the CPPP Tender ID?", "answer": "2026_MU_937920_1", "source_page": "1", "supporting_passage": "Tender ID: 2026_MU_937920_1"}
+{"tender_id": "T007", "question": "What is the tender reference number?", "answer": "MU/2(138)/2025-UE/605", "source_page": "1", "supporting_passage": "Tender Reference Number: MU/2(138)/2025-UE/605"}
+{"tender_id": "T007", "question": "Which organisation issued this tender?", "answer": "Manipur University", "source_page": "1", "supporting_passage": "Organisation Chain: Manipur University"}
+{"tender_id": "T007", "question": "What is the estimated tender value?", "answer": "INR 6,89,673", "source_page": "2", "supporting_passage": "Tender Value in ₹: 6,89,673"}
+{"tender_id": "T007", "question": "What is the tender fee?", "answer": "INR 500", "source_page": "2", "supporting_passage": "Tender Fee in ₹: 500"}
+{"tender_id": "T007", "question": "Is tender fee exemption allowed?", "answer": "No", "source_page": "2", "supporting_passage": "Tender Fee Exemption Allowed: No"}
+{"tender_id": "T007", "question": "What is the EMD amount?", "answer": "INR 13,793", "source_page": "2", "supporting_passage": "EMD Amount in ₹: 13,793"}
+{"tender_id": "T007", "question": "Is EMD exemption allowed?", "answer": "No", "source_page": "2", "supporting_passage": "EMD Exemption Allowed: No"}
+{"tender_id": "T007", "question": "What is the contract period?", "answer": "45 days", "source_page": "2", "supporting_passage": "Period Of Work (Days): 45"}
+{"tender_id": "T007", "question": "What is the bid submission deadline?", "answer": "22-12-2026 at 03:00 PM", "source_page": "3", "supporting_passage": "Bid Submission End Date: 22-Dec-2026 03:00 PM"}
+{"tender_id": "T008", "question": "What is the CPPP Tender ID?", "answer": "2026_AIIMB_937082_1", "source_page": "1", "supporting_passage": "Tender ID: 2026_AIIMB_937082_1"}
+{"tender_id": "T008", "question": "What is the tender reference number?", "answer": "AIIMS Bathinda/Engg./26-27/6049", "source_page": "1", "supporting_passage": "Tender Reference Number: AIIMS Bathinda/Engg./26-27/6049"}
+{"tender_id": "T008", "question": "Which organisation issued this tender?", "answer": "All India Institute of Medical Sciences (AIIMS), Bathinda", "source_page": "1", "supporting_passage": "Organisation Chain: All India Institute of Medical Sciences Bathinda"}
+{"tender_id": "T008", "question": "What is the estimated tender value?", "answer": "INR 11,93,760", "source_page": "2", "supporting_passage": "Tender Value in ₹: 11,93,760"}
+{"tender_id": "T008", "question": "What is the EMD amount?", "answer": "INR 30,000", "source_page": "2", "supporting_passage": "EMD Amount in ₹: 30,000"}
+{"tender_id": "T008", "question": "Is EMD exemption allowed?", "answer": "Yes", "source_page": "2", "supporting_passage": "EMD Exemption Allowed: Yes"}
+{"tender_id": "T008", "question": "What is the tender fee?", "answer": "INR 0", "source_page": "2", "supporting_passage": "Tender Fee in ₹: 0.00"}
+{"tender_id": "T008", "question": "What is the bid validity period?", "answer": "180 days", "source_page": "2", "supporting_passage": "Bid Validity (Days): 180"}
+{"tender_id": "T008", "question": "What is the bid submission deadline?", "answer": "05-01-2027 at 05:00 PM", "source_page": "2", "supporting_passage": "Bid Submission End Date: 05-Jan-2027 05:00 PM"}
+{"tender_id": "T008", "question": "When will the bid be opened?", "answer": "07-01-2027 at 09:00 AM", "source_page": "2", "supporting_passage": "Bid Opening Date: 07-Jan-2027 09:00 AM"}
+{"tender_id": "T009", "question": "What is the CPPP Tender ID?", "answer": "2026_NHPC_937227_1", "source_page": "1", "supporting_passage": "Tender ID: 2026_NHPC_937227_1"}
+{"tender_id": "T009", "question": "What is the tender reference number?", "answer": "NH/PP-II/PnC/Pkg. No. C-898/2026/2312", "source_page": "1", "supporting_passage": "Tender Reference Number: NH/PP-II/PnC/Pkg. No. C-898/2026/2312"}
+{"tender_id": "T009", "question": "Which organisation issued this tender?", "answer": "NHPC Limited, Parbati II Project", "source_page": "1", "supporting_passage": "Organisation Chain: NHPC Limited || Parbati II Project-NHPC"}
+{"tender_id": "T009", "question": "What is the estimated tender value?", "answer": "INR 78,49,013", "source_page": "2", "supporting_passage": "Tender Value in ₹: 78,49,013"}
+{"tender_id": "T009", "question": "What is the EMD amount?", "answer": "INR 1,57,000", "source_page": "2", "supporting_passage": "EMD Amount in ₹: 1,57,000"}
+{"tender_id": "T009", "question": "Is EMD exemption allowed?", "answer": "Yes", "source_page": "2", "supporting_passage": "EMD Exemption Allowed: Yes"}
+{"tender_id": "T009", "question": "What is the tender fee?", "answer": "INR 1,180", "source_page": "2", "supporting_passage": "Tender Fee in ₹: 1,180"}
+{"tender_id": "T009", "question": "What is the bid validity period?", "answer": "120 days", "source_page": "2", "supporting_passage": "Bid Validity (Days): 120"}
+{"tender_id": "T009", "question": "What is the period of work?", "answer": "90 days", "source_page": "2", "supporting_passage": "Period Of Work (Days): 90"}
+{"tender_id": "T009", "question": "What is the bid submission deadline?", "answer": "31-12-2026 at 06:55 PM", "source_page": "3", "supporting_passage": "Bid Submission End Date: 31-Dec-2026 06:55 PM"}
+{"tender_id": "T010", "question": "What is the CPPP Tender ID?", "answer": "2026_NHPC_938357_1", "source_page": "1", "supporting_passage": "Tender ID: 2026_NHPC_938357_1"}
+{"tender_id": "T010", "question": "What is the tender reference number?", "answer": "NH/TSV/CONT/MC-171/NIT-1103", "source_page": "1", "supporting_passage": "Tender Reference Number: NH/TSV/CONT/MC-171/NIT-1103"}
+{"tender_id": "T010", "question": "Which organisation issued this tender?", "answer": "NHPC Limited, Teesta-V Power Station", "source_page": "1", "supporting_passage": "Organisation Chain: NHPC Limited || Teesta-V Power Station-NHPC"}
+{"tender_id": "T010", "question": "What is the estimated tender value?", "answer": "INR 6,37,200", "source_page": "2", "supporting_passage": "Tender Value in ₹: 6,37,200"}
+{"tender_id": "T010", "question": "What is the EMD amount?", "answer": "INR 13,000", "source_page": "2", "supporting_passage": "EMD Amount in ₹: 13,000"}
+{"tender_id": "T010", "question": "Is EMD exemption allowed?", "answer": "Yes", "source_page": "2", "supporting_passage": "EMD Exemption Allowed: Yes"}
+{"tender_id": "T010", "question": "What is the tender fee?", "answer": "INR 590", "source_page": "2", "supporting_passage": "Tender Fee in ₹: 590"}
+{"tender_id": "T010", "question": "What is the bid validity period?", "answer": "120 days", "source_page": "2", "supporting_passage": "Bid Validity (Days): 120"}
+{"tender_id": "T010", "question": "What is the period of work?", "answer": "45 days", "source_page": "2", "supporting_passage": "Period Of Work (Days): 45"}
+{"tender_id": "T010", "question": "What is the bid submission deadline?", "answer": "07-01-2027 at 05:30 AM", "source_page": "2", "supporting_passage": "Bid Submission End Date: 07-Jan-2027 05:30 AM"}
