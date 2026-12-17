@@ -3,6 +3,7 @@
 
 # 1. Import required libraries
 import io
+import os
 from pathlib import Path
 from contextlib import asynccontextmanager
 
@@ -19,14 +20,9 @@ from pydantic import BaseModel
 # 2. Configure device and model path
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-BASE_DIR = Path(__file__).resolve().parent
-
 # Find the model checkpoint saved in TASK2
-CHECKPOINT_PATH = (
-    BASE_DIR.parent
-    / "TASK2"
-    / "checkpoints"
-    / "best_model.pth"
+CHECKPOINT_PATH = Path(
+    os.getenv("MODEL_PATH", "/models/best_model.pth")
 )
 
 
@@ -137,6 +133,12 @@ class PredictionResponse(BaseModel):
 # 10. Create POST endpoint for image prediction
 @app.post("/predict", response_model=PredictionResponse)
 async def predict(file: UploadFile = File(...)):
+
+    if model is None:
+        raise HTTPException(
+            status_code=503,
+            detail="Model is not loaded."
+        )
 
     # Check whether the uploaded file is an image
     if not file.content_type or not file.content_type.startswith("image/"):
