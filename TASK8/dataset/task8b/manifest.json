@@ -1,0 +1,302 @@
+[
+  {
+    "tender_id": "T001",
+    "example_id": "T001_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T001.txt"
+  },
+  {
+    "tender_id": "T001",
+    "example_id": "T001_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T001.txt"
+  },
+  {
+    "tender_id": "T001",
+    "example_id": "T001_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T001.txt"
+  },
+  {
+    "tender_id": "T001",
+    "example_id": "T001_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T001.txt"
+  },
+  {
+    "tender_id": "T001",
+    "example_id": "T001_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T001.txt"
+  },
+  {
+    "tender_id": "T002",
+    "example_id": "T002_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T002.txt"
+  },
+  {
+    "tender_id": "T002",
+    "example_id": "T002_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T002.txt"
+  },
+  {
+    "tender_id": "T002",
+    "example_id": "T002_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T002.txt"
+  },
+  {
+    "tender_id": "T002",
+    "example_id": "T002_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T002.txt"
+  },
+  {
+    "tender_id": "T002",
+    "example_id": "T002_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T002.txt"
+  },
+  {
+    "tender_id": "T003",
+    "example_id": "T003_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T003.txt"
+  },
+  {
+    "tender_id": "T003",
+    "example_id": "T003_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T003.txt"
+  },
+  {
+    "tender_id": "T003",
+    "example_id": "T003_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T003.txt"
+  },
+  {
+    "tender_id": "T003",
+    "example_id": "T003_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T003.txt"
+  },
+  {
+    "tender_id": "T003",
+    "example_id": "T003_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T003.txt"
+  },
+  {
+    "tender_id": "T004",
+    "example_id": "T004_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T004.txt"
+  },
+  {
+    "tender_id": "T004",
+    "example_id": "T004_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T004.txt"
+  },
+  {
+    "tender_id": "T004",
+    "example_id": "T004_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T004.txt"
+  },
+  {
+    "tender_id": "T004",
+    "example_id": "T004_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T004.txt"
+  },
+  {
+    "tender_id": "T004",
+    "example_id": "T004_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T004.txt"
+  },
+  {
+    "tender_id": "T005",
+    "example_id": "T005_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T005.txt"
+  },
+  {
+    "tender_id": "T005",
+    "example_id": "T005_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T005.txt"
+  },
+  {
+    "tender_id": "T005",
+    "example_id": "T005_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T005.txt"
+  },
+  {
+    "tender_id": "T005",
+    "example_id": "T005_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T005.txt"
+  },
+  {
+    "tender_id": "T005",
+    "example_id": "T005_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\old_gem\\T005.txt"
+  },
+  {
+    "tender_id": "T006",
+    "example_id": "T006_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10067275.txt"
+  },
+  {
+    "tender_id": "T006",
+    "example_id": "T006_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10067275.txt"
+  },
+  {
+    "tender_id": "T006",
+    "example_id": "T006_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10067275.txt"
+  },
+  {
+    "tender_id": "T006",
+    "example_id": "T006_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10067275.txt"
+  },
+  {
+    "tender_id": "T006",
+    "example_id": "T006_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10067275.txt"
+  },
+  {
+    "tender_id": "T007",
+    "example_id": "T007_ex1",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10120731.txt"
+  },
+  {
+    "tender_id": "T007",
+    "example_id": "T007_ex2",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10120731.txt"
+  },
+  {
+    "tender_id": "T007",
+    "example_id": "T007_ex3",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10120731.txt"
+  },
+  {
+    "tender_id": "T007",
+    "example_id": "T007_ex4",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10120731.txt"
+  },
+  {
+    "tender_id": "T007",
+    "example_id": "T007_ex5",
+    "split": "train",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10120731.txt"
+  },
+  {
+    "tender_id": "T008",
+    "example_id": "T008_ex1",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10192070.txt"
+  },
+  {
+    "tender_id": "T008",
+    "example_id": "T008_ex2",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10192070.txt"
+  },
+  {
+    "tender_id": "T008",
+    "example_id": "T008_ex3",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10192070.txt"
+  },
+  {
+    "tender_id": "T008",
+    "example_id": "T008_ex4",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10192070.txt"
+  },
+  {
+    "tender_id": "T008",
+    "example_id": "T008_ex5",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10192070.txt"
+  },
+  {
+    "tender_id": "T009",
+    "example_id": "T009_ex1",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10198702.txt"
+  },
+  {
+    "tender_id": "T009",
+    "example_id": "T009_ex2",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10198702.txt"
+  },
+  {
+    "tender_id": "T009",
+    "example_id": "T009_ex3",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10198702.txt"
+  },
+  {
+    "tender_id": "T009",
+    "example_id": "T009_ex4",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10198702.txt"
+  },
+  {
+    "tender_id": "T009",
+    "example_id": "T009_ex5",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-10198702.txt"
+  },
+  {
+    "tender_id": "T010",
+    "example_id": "T010_ex1",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-9830361.txt"
+  },
+  {
+    "tender_id": "T010",
+    "example_id": "T010_ex2",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-9830361.txt"
+  },
+  {
+    "tender_id": "T010",
+    "example_id": "T010_ex3",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-9830361.txt"
+  },
+  {
+    "tender_id": "T010",
+    "example_id": "T010_ex4",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-9830361.txt"
+  },
+  {
+    "tender_id": "T010",
+    "example_id": "T010_ex5",
+    "split": "test",
+    "source_file": "TASK8\\dataset\\extracted_text\\new_gem\\GeM-Bidding-9830361.txt"
+  }
+]

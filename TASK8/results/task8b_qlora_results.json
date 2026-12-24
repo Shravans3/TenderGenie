@@ -1,0 +1,14 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "task": "8B",
+    "method": "QLoRA",
+    "quantization": "NF4 4-bit",
+    "device": "CPU",
+    "training_examples": 35,
+    "epochs": 1,
+    "training_steps": 35,
+    "training_time_seconds": 1071.8526442050934,
+    "average_step_time_seconds": 30.62436126300267,
+    "peak_process_ram_mb": 4045.37890625,
+    "trainable_parameters": 1081344
+}

@@ -1,0 +1,225 @@
+
+--- PAGE 1 ---
+Bid Details
+Bid End Date/Time
+18-12-2026 14:00:00
+Bid Opening
+Date/Time
+19-12-2026 14:00:00
+Bid Offer
+Validity (From End Date)
+90 (Days)
+Ministry/State Name
+Ministry Of Electronics And Information Technology
+Department Name
+Department Of Electronics And Information Technology
+Organisation Name
+Centre For Development Of Advanced Computing (c-dac)
+Office Name
+Thiruvananthapuram
+Contact details of
+Grievance redressal
+HOD Email id :gem-hod-tvm@cdac.in
+Buyer Email id: s.dhanya@cdac.in
+Item Category
+GlobalTenderCategory (Q3)
+Global Tender Title
+Wirebond removal for BGA packaged semiconductor chips
+56  /
+MSE Relaxation for Years Of Experience
+and Turnover
+Yes | Complete
+5
+Startup Relaxation for Years Of
+Experience and Turnover
+Yes | Complete
+Minimum number of
+bids required to disable automatic bid
+extension
+1
+Number of days for which Bid
+would be auto-extended
+3
+DE  >  >   /
+Number of Auto Extension count
+1
+5/Type of Bid
+Two Packet Bid
+Bid Number: GEM/2026/B/8347735
+Dated: 08-12-2026
+L  ' / Global Tender Document
+This Global Tender Bid is governed by General Terms and Conditions of Global Tender
+1 / 5
+
+--- PAGE 2 ---
+O / Allowed Terms of
+delivery
+The items are required to be supplied at Centre for
+Development of Advanced Computing (C-DAC),
+Vellayambalam, Thiruvananthapuram - PB No: 695033
+Kerala, India
+O / Payment terms
+100% payment within 30days after delivery and acceptance
+of items by C-DAC(T)
+P    'R
+Time allowed for Technical
+Clarifications during technical evaluation
+2 Days
+P S/Evaluation Method
+Total value wise evaluation
+T '  ;  / Financial
+Document Required
+Yes
+U' /Arbitration Clause
+No
+Mediation Clause
+No
+Bid Details
+EMD Detail
+Required
+No
+ePBG Detail
+Required
+No
+Bid splitting not applied.
+MII Purchase Preference
+MII Purchase Preference
+No
+W 5  :/Details of the Competent Authority for MII
+W 5  %//5/Oce /
+Department / Division of Competent Authority
+CDAC
+CA Approval Number
+CDAC/HDG27027/17024
+W 5  /Competent Authority
+Approval Date
+09-11-2026
+W 5 X 5   '  *W6
+Brief Description of the Approval Granted
+by Competent Authority
+Since the tendered service is not available domestically,
+Global Tender is published with the approval of Competent
+Authority
+Competent Authority Approval for not opting Make In India Preference : View Document
+MSE Purchase Preference
+2 / 5
+
+--- PAGE 3 ---
+MSE Purchase Preference
+Yes
+Y   \   %/ 5
+E 5, >  P L1+X% /
+Purchase Preference to MSE OEMs/ Service
+Provider available upto price within L1+X%
+15
+Y   \   %/ 5
+E 5    
+5 / Percentage of Bid quantity/amount for
+MSE OEMs/ Service Provider Purchase preference
+25
+1. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of
+Experience Criteria" as defined above subject to their meeting of quality and technical specifications. The bidder
+seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for
+Relaxation.
+2. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of "Bidder
+Turnover" as defined above subject to their meeting of quality and technical specifications. If the bidder is DPIIT
+Registered OEM of the offered products, it would be relaxed from the "OEM Average Turnover" criteria also
+subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Turnover shall
+upload the supporting documents to prove his eligibility for Relaxation.
+3. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and
+for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc.
+This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any
+impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of
+quoted prices which would be determined by the buyer based on its own assessment of reasonableness and
+based on competitive prices received in Bid / RA process.
+GlobalTenderCategory
+Buyer Template
+Download
+X      O/Buyer Added Bid Specific Terms and Conditions
+1. Buyer Added Bid Specific ATC
+Buyer uploaded ATC document Click here to view the file.
+Disclaimer
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+3 / 5
+
+--- PAGE 4 ---
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+4 / 5
+
+--- PAGE 5 ---
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+b -  %    /This Bid is also governed by the General Terms and Conditions
+b -   26  % E               5   E
+E           
+W 5     E               >
+e 6         %   /In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+b/Thank You---
+5 / 5

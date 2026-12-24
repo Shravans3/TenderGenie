@@ -1,0 +1,391 @@
+
+--- PAGE 1 ---
+Bid Details
+Bid End Date/Time
+01-12-2026 15:00:00
+Bid Opening
+Date/Time
+02-12-2026 15:00:00
+Bid Offer
+Validity (From End Date)
+95 (Days)
+Ministry/State Name
+Ministry Of Steel
+Department Name
+Steel Authority Of India Limited
+Organisation Name
+Chandrapur Ferro Alloy Plant
+Office Name
+Chandrapur
+Contact details of
+Grievance redressal
+HOD Email id :dvrc3@sail.in
+Buyer Email id: suhasni.rathod@mjunction.in
+Total Quantity
+4
+Item Category
+CENTRIFUGAL BLOWER 10 HP
+GeMARPTS *   -'./ / Searched
+Strings used in GeMARPTS
+CENTRIFUGAL BLOWER 10 HP
+GeMARPTS *   0 / Searched
+Result generated in GeMARPTS
+Centrifugal Fan Blower, Centrifuge Tubes (V3), Submersible
+Pump Starters (Motor starter controls), Industrial Siren /
+Electrical Siren
+5 (- / Relevant
+Categories selected for notification
+Centrifugal Fan Blower
+8  %   5
+MSE Relaxation for Years of
+Experience and Turnover
+No
+8  %   5
+Startup Relaxation for Years of
+Experience and Turnover
+No
+Document required
+from seller
+Certificate (Requested in ATC)
+In case any bidder is seeking exemption from Experience /
+Turnover Criteria, the supporting documents to prove his
+eligibility for exemption must be uploaded for evaluation by
+the buyer
+Bid Number: GEM/2026/B/8302403
+Dated: 21-11-2026
+Bid Document
+1 / 8
+
+--- PAGE 2 ---
+G  I J  @  'I
+I  @
+K? %  /Do you want to show
+documents uploaded by bidders to all
+bidders participated in bid?
+No
+O   ? / Minimum number of
+bids required to disable automatic bid
+extension
+3
+I  ?, -     -
+Number of days for which Bid
+would be auto-extended
+7
+G*  @  @   /
+Number of Auto Extension count
+1
+0%  @= @/Bid to RA enabled
+Yes
+0%  / /RA Qualication Rule
+H1-Highest Priced Bid Elimination
+5/Type of Bid
+Two Packet Bid
+S    'U
+Time allowed for Technical
+Clarifications during technical evaluation
+3 Days
+V O (W V 5 /
+I J)/Inspection Required (By
+Empanelled Inspection Authority / Agencies
+pre-registered with GeM)
+No
+Payment Timelines
+Payments shall be made to the Seller within 30 days of
+issue of consignee receipt-cum-acceptance certificate
+CRAC) and on-line submission of bills (This is in
+supersession of 10 days time as provided in clause 12 of
+GeM GTC)
+S W/Evaluation Method
+Total value wise evaluation
+Z '  O  / Financial
+Document Required
+Yes
+Arbitration Clause
+No
+Mediation Clause
+No
+Bid Details
+EMD Detail
+O/Required
+No
+ePBG Detail
+2 / 8
+
+--- PAGE 3 ---
+O/Required
+No
+Bid splitting not applied.
+MII Purchase Preference
+MII Purchase Preference
+Yes
+5, @
+S L1+X%    *  / Purchase
+Preference to MII sellers availabele upto price
+within L1+X%
+20
+5    
+5 / Maximum Percentage of Bid
+quantity for MII purchase preference
+50
+5)
+2017    G 1/G 2  '
+16.09.2020 (-    ) / Allow
+participation only from Class 1/Class 2 local
+suppliers as per the Public
+procurement(Preference to Make-in-india) order
+2017 date 16.09.2020(as amended and
+applicable time to time)
+Yes, in compliance with the MII ORDER : DPIIT Order(as
+amended and applicable time to time)
+MSE Purchase Preference
+MSE Purchase Preference
+Yes
+c   e   %/ 5
+5, @  S L1+X% /
+Purchase Preference to MSE OEMs/ Service
+Provider available upto price within L1+X%
+15
+c   e   %/ 5
+5    
+5 / Percentage of Bid quantity/amount for
+MSE OEMs/ Service Provider Purchase preference
+25
+f   /TReDS Payment Details
+This Bid provides for Trade Receivables Discounting System (TReDS) as Preferred mode of payment.
+For MSME sellers, payments may be processed through a TReDS exchange in which the Buyer is
+registered, subject to applicable policy and regulatory guidelines. Accordingly, sellers intending to
+avail payment through TReDS are required to be registered with at least one TReDS exchange in
+which the buyer is registered.
+3 / 8
+
+--- PAGE 4 ---
+S.No.
+Name
+1
+RXIL
+2
+M1XCHANGE
+3
+INVOICEMART
+1. Preference to Make In India products (For bids < 200 Crore):Preference shall be given to Class 1 local supplier
+as defined in public procurement (Preference to Make in India), Order 2017 as amended from time to time and its
+subsequent Orders/Notifications issued by concerned Nodal Ministry for specific Goods/Products. The minimum
+local content to qualify as a Class 1 local supplier is denoted in the bid document. If the bidder wants to avail the
+Purchase preference, the bidder must upload a certificate from the OEM regarding the percentage of the local
+content and the details of locations at which the local value addition is made along with their bid, failing which
+no purchase preference shall be granted. In case the bid value is more than Rs 10 Crore, the declaration relating
+to percentage of local content shall be certified by the statutory auditor or cost auditor, if the OEM is a company
+and by a practicing cost accountant or a chartered accountant for OEMs other than companies as per the Public
+Procurement (preference to Make-in -India) order 2017 dated 04.06.2020. Only Class-I and Class-II Local suppliers
+as per MII order dated 4.6.2020 will be eligible to bid. Non - Local suppliers as per MII order dated 04.06.2020 are
+not eligible to participate. However, eligible micro and small enterprises will be allowed to participate .The
+buyers are advised to refer the OM No.F.1/4/2021-PPD dated 18.05.2023.
+OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy
+for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017
+and its subsequent Orders/Notifications issued by concerned Ministry .Benefits of MSE will be allowed only if
+seller/service provider is validated on-line in GeM profile as well as validated and approved by Buyer after
+evaluation of documents submitted.
+2. Purchase preference to Micro and Small Enterprises (MSEs): Purchase preference will be given to MSEs
+having valid Udyam Certificate and whose credentials are validated online through Udyam Registration portal as
+defined in Public Procurement Policy for Micro and Small Enterprises (MSEs) Order, 2012 dated 23.03.2012 issued
+by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned
+Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the
+manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service
+provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and
+Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any
+purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in
+respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on
+documentary evidence submitted in case of product bids, whereas in case of services the eligibility is
+automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected
+by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given
+opportunity to match L-1 price and contract will be awarded for 25% (selected by Buyer) percentage of total
+quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of
+Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public
+Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated
+on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted.
+3. Reverse Auction would be conducted amongst all the technically qualified bidders except the Highest quoting
+bidder. The technically qualified Highest Quoting bidder will not be allowed to participate in RA. However, H-1
+will also be allowed to participate in RA in following cases:
+i. If number of technically qualified bidders are only 2 or 3.
+ii. If Buyer has chosen to split the bid amongst N sellers, and H1 bid is coming within N.
+iii. In case Primary product of only one OEM is left in contention for participation in RA on elimination of H-1.
+iv. If L-1 is non-MSE and H-1 is eligible MSE and H-1 price is coming within price band of 15% of Non-MSE L-1
+v. If L-1 is non-MII and H-1 is eligible MII and H-1 price is coming within price band of 20% of Non-MII L-1
+CENTRIFUGAL BLOWER 10 HP ( 4 pieces )
+1  ( 2  ' %%  g * % 5h    O/Minimum 50% and 20% Local
+Content required for qualifying as Class 1 and Class 2 Local Supplier respectively)
+U /Technical Specifications
+4 / 8
+
+--- PAGE 5 ---
+U ' /Buyer
+Specification Document
+Download
+0@i    /Consignees/Reporting Officer and Quantity
+S.N
+o.
+0@i
+Consignee
+Reporting/Officer
+Address
+Quantity
+Delivery
+Days
+1
+Niraj Prakash
+Tembhekar
+442401,SAIL-Chandrapur Ferro
+Alloy Plant, Mul Road,
+Chandrapur
+4
+30
+J      k/Buyer Added Bid Specific Terms and Conditions
+1. Generic
+OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up
+to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to
+increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at
+the contracted rates. The delivery period of quantity shall commence from the last date of original
+delivery order and in cases where option clause is exercised during the extended delivery period the
+additional time shall commence from the last date of extended delivery period. The additional delivery
+time shall be (Increased quantity  Original quantity)  Original delivery period (in days), subject to
+minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the
+original delivery period. The Purchaser may extend this calculated delivery duration up to the original
+delivery period while exercising the option clause. Bidders must comply with these terms.
+2. Buyer Added Bid Specific ATC
+Buyer Added text based ATC clauses
+TECHNICAL SPECIFICATION OF CENTRIFUGAL BLOWERS FOR SP-1 MANUAL SINTER POTS
+Sr No: 1
+ITEM CODE: 60211009001051
+Description: CENTRIFUGAL BLOWER 10 HP-Industrial centrifugal, belt-driven, single-inlet single-width (SIS
+W) ID blower, with the following specifications: Capacity: Approximately 2,500 m/h per blower. Static Pres
+sure: 500 mmWC nominal; supplier to submit performance curve covering the 300600 mmWC range. Mot
+or: 10 HP (7.5 kW), 415 V, 3-phase, 50 Hz, TEFC, IP55. Operating Temperature: Suitable for continuous ha
+ndling of hot, dust-laden gases up to 200C. Material of Construction: MS fabricated casing and impeller su
+itable for the specified operating temperature. Suction Inlet: 160 mm ID, flanged. Discharge Outlet: Size a
+nd orientation as per manufacturer's design, subject to purchaser's connection requirements. Drive and Ac
+cessories: Belt drive, pulleys, shaft, bearings, belt guard, foundation frame, inspection access and drain pl
+ug. Balancing: Impeller to be statically and dynamically balanced as per applicable standards. Performanc
+e Guarantee: Supplier shall specify and guarantee airflow, static pressure, fan RPM and absorbed power at
+the specified operating temperature, and confirm motor adequacy and material suitability. Flanges: Final i
+nlet/outlet flange dimensions and bolt-hole patterns shall be mutually agreed upon before manufacture.
+QTY:- 4
+5 / 8
+
+--- PAGE 6 ---
+UNIT:- Nos
+Special Terms & Conditions
+1) DELVERY PERIOD: 1 MONTH FROM DATE OF PO
+2) DOCUMENTS REQUIRED: WARRANTY CERTIFICATE, TEST CERTIFICATE, IMPELLER DRAWING
+3) INSPECTION CRITERIA: AS PER SPECIFICATIONS
+4) INSPECTION PLACE: AT CFP, CHANDRAPUR
+5) PAYMENT TERMS: AS PER SAIL P-1
+6) PACKING: The items shall be securely packed in suitable protective packaging to prevent damage, defor
+mation, or corrosion during handling, storage, and transportation.
+7) MARKING: Each package shall be clearly marked with the material description, size/specification, quanti
+ty, purchase order number, and consignee details
+8) THE TENDERER WILL BE RESPONSIBLE FOR BUILDING AWARENESS AMONG THEIR CONCERNED EMPLOY
+EES ABOUT THE APPLICABLE RULES REGARDING ENVIRONMENT
+9) ALL OTHER TERMS & CONDITIONS AS PER SAIL P1.
+Instruction to bidders:
+Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any responsi
+bility in this regards. GST reimbursement will be as per actuals or as per applicable rates (whichever is low
+er), subject to the maximum of quoted GST %.
+Bidder shall submit the following documents along with their bid for Vendor Code Creation:
+a. Copy of PAN Card.
+b. Copy of GSTIN.
+c. Copy of Cancelled Cheque.
+d. Copy of EFT Mandate duly certified by Bank.
+Supplier shall ensure that the Invoice is raised in the name of Consignee with GSTIN of Consignee only.
+While generating invoice in GeM portal, the seller must upload scanned copy of GST invoice and the screen
+shot of GST portal confirming payment of GST.
+SAIL P1 is applicable
+Eligibility Criteria: Bidders shall have successfully supplied similar industrial centrifugal blowers/fans dur
+ing the last seven (07) years, supported by self-attested copies of purchase orders and completion certific
+ates issued by Central/State Government organizations, PSUs, Joint Venture Companies having at least on
+e Central/State Government organization or PSU as a partner, or Public Limited Companies
+3. Buyer Added Bid Specific ATC
+Buyer uploaded ATC document Click here to view the file.
+Disclaimer
+6 / 8
+
+--- PAGE 7 ---
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+7 / 8
+
+--- PAGE 8 ---
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+l 8  %    /This Bid is also governed by the General Terms and Conditions
+l 8   26  % *               5   *
+V 5     *               @
+n h         %   /In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+l/Thank You---
+8 / 8

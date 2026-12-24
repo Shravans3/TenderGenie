@@ -1,0 +1,15 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "method": "LoRA",
+    "quantization": "None - FP32",
+    "device": "CPU",
+    "training_examples": 79,
+    "validation_examples": 98,
+    "epochs": 1,
+    "training_time_seconds": 304.64767384529114,
+    "average_step_time_seconds": 3.856299668927736,
+    "training_steps": 79,
+    "validation_loss": 1.6718720197677612,
+    "peak_process_ram_mb": 3639.8125,
+    "trainable_parameters": 1081344
+}

@@ -1,0 +1,20 @@
+{"prompt":"What is the bid number?","completion":"The bid number is GEM/2026/B/8302403."}
+{"prompt":"What is the bid end date and time?","completion":"The bid ends on 01-12-2026 at 15:00:00."}
+{"prompt":"What is the bid opening date and time?","completion":"The bid opens on 02-12-2026 at 15:00:00."}
+{"prompt":"What is the bid validity period?","completion":"The bid validity period is 95 days."}
+{"prompt":"Which organisation issued this tender?","completion":"The tender was issued by Chandrapur Ferro Alloy Plant, under Steel Authority of India Limited (SAIL), Ministry of Steel."}
+{"prompt":"What product is being procured and in what quantity?","completion":"The tender is for 4 centrifugal blowers of 10 HP capacity."}
+{"prompt":"Are MSE bidders eligible for experience and turnover relaxation?","completion":"No. MSE relaxation for experience and turnover is not allowed."}
+{"prompt":"Are startups eligible for experience and turnover relaxation?","completion":"No. Startup relaxation for experience and turnover is not allowed."}
+{"prompt":"What document is required from the seller?","completion":"A certificate requested in the Additional Terms and Conditions (ATC) is required. Bidders seeking exemption from experience or turnover criteria must upload supporting documents."}
+{"prompt":"Is EMD required?","completion":"No. EMD is not required for this tender."}
+{"prompt":"Is ePBG required?","completion":"No. ePBG is not required for this tender."}
+{"prompt":"What is the payment timeline under the GeM bid details?","completion":"Payment must be made within 30 days of issue of the consignee receipt-cum-acceptance certificate (CRAC) and online submission of bills."}
+{"prompt":"What are the MSE purchase preference conditions?","completion":"MSE purchase preference is available up to L1 plus 15%, with a maximum preference quantity of 25% of the bid quantity."}
+{"prompt":"What are the Make in India purchase preference conditions?","completion":"MII purchase preference is available up to L1 plus 20%, with a maximum preference quantity of 50% of the bid quantity. Class 1 and Class 2 local suppliers are allowed to participate."}
+{"prompt":"What is the delivery period and delivery location?","completion":"The delivery period is 30 days. Delivery is to SAIL-Chandrapur Ferro Alloy Plant, Mul Road, Chandrapur, Maharashtra."}
+{"prompt":"What are the technical specifications of the centrifugal blower?","completion":"The blower is a 10 HP (7.5 kW), 415 V, 3-phase, 50 Hz industrial centrifugal belt-driven blower. Its approximate capacity is 2,500 cubic metres per hour, with nominal static pressure of 500 mmWC."}
+{"prompt":"What documents are required with the supplied blower?","completion":"The required documents are a warranty certificate, test certificate and impeller drawing."}
+{"prompt":"What are the inspection requirements?","completion":"Inspection is not required by an empanelled GeM inspection authority. The buyer-added terms state that inspection criteria will be as per specifications and the inspection place is CFP, Chandrapur."}
+{"prompt":"What experience is required from bidders?","completion":"Bidders must have successfully supplied similar industrial centrifugal blowers or fans during the last seven years. They must submit self-attested purchase orders and completion certificates from eligible government organisations, PSUs, joint ventures with government or PSU partners, or public limited companies."}
+{"prompt":"What are the vendor code creation documents and GST invoice requirements?","completion":"For vendor code creation, bidders must submit PAN, GSTIN, a cancelled cheque and a bank-certified EFT mandate. The invoice must be raised in the consignee's name with the consignee's GSTIN. The seller must upload the scanned GST invoice and a screenshot from the GST portal confirming GST payment."}

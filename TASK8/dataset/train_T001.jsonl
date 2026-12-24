@@ -1,0 +1,13 @@
+{"prompt":"What is the bid end date and time?","completion":"The bid ends on 04-12-2026 at 13:00:00."}
+{"prompt":"What is the bid opening date and time?","completion":"The bid opens on 05-12-2026 at 13:00:00."}
+{"prompt":"What is the bid validity period?","completion":"The bid validity period is 180 days from the bid end date."}
+{"prompt":"What is the EMD amount?","completion":"The EMD amount is INR 49,500. The document also lists USD 520, JPY 815 and EUR 459."}
+{"prompt":"What is the ePBG percentage?","completion":"The ePBG percentage is 5%."}
+{"prompt":"What is the required ePBG duration?","completion":"The required ePBG duration is 18 months."}
+{"prompt":"What is the delivery period?","completion":"The delivery period is 4 months."}
+{"prompt":"What are the payment terms?","completion":"100% payment will be released within 10 days of issue of the Consignee Receipt and Acceptance Certificate (CRAC) and submission of bills."}
+{"prompt":"Are MSE bidders given relaxation in experience and turnover criteria?","completion":"No. MSE relaxation for experience and turnover criteria is not allowed in this tender."}
+{"prompt":"Are startups given relaxation in experience and turnover criteria?","completion":"No. Startup relaxation for experience and turnover criteria is not allowed in this tender."}
+{"prompt":"Which documents are required from the seller?","completion":"The seller must provide the certificate requested in the ATC, compliance with the BoQ specification, and supporting documents."}
+{"prompt":"What documents are needed to claim exemption from experience or turnover criteria?","completion":"The bidder must upload supporting documents proving eligibility for exemption. These documents will be evaluated by the buyer."}
+{"prompt":"Has the buyer added any Additional Terms and Conditions (ATC)?","completion":"Yes. The buyer has uploaded a separate ATC document. Its detailed contents are not available in the extracted tender text."}

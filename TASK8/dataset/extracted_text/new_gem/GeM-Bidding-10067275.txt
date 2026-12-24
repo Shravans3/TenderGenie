@@ -1,0 +1,893 @@
+
+--- PAGE 1 ---
+Bid Details
+Bid End Date/Time
+12-11-2026 16:00:00
+Bid Opening
+Date/Time
+13-11-2026 16:00:00
+Bid Offer
+Validity (From End Date)
+120 (Days)
+Ministry/State Name
+Ministry Of Education
+Department Name
+Department Of Higher Education
+Organisation Name
+Aligarh Muslim University (amu)
+Office Name
+Up
+Contact details of
+Grievance redressal
+HOD Email id :hod.amu.up@nic.in
+Buyer Email id: aeesss.elect@amu.ac.in
+Total Quantity
+1
+Item Category
+Power Transformer, Oil immersed type (Q3)
+3 , .    /  %
+Minimum Average Annual
+Turnover of the bidder (For the last 3
+Financial Years)
+30 Lakh (s)
+3 .
+OEM Average Turnover (Last 3 Years)
+240 Lakh (s)
+78 
+Years of Past Experience Required for
+same/similar service
+3 Year (s)
+Turnover eligibility criteria
+To be verified by the buyer at the time of technical
+evaluation
+MSE
+Relaxation for Turnover
+Yes | Complete
+Startup Relaxation for Years of
+Experience and Turnover
+No
+Bid Number: GEM/2026/B/8188600
+Dated: 23-10-2026
+Bid Document
+1 / 15
+
+--- PAGE 2 ---
+E    '/Document required
+from seller
+Experience Criteria,Past Performance,Bidder
+Turnover,Certificate (Requested in ATC),OEM Authorization
+Certificate,OEM Annual Turnover,Compliance of BoQ
+specification and supporting document
+In case any bidder is seeking exemption from Experience /
+Turnover Criteria, the supporting documents to prove his
+eligibility for exemption must be uploaded for evaluation by
+the buyer
+F  H I  =  'H
+J     H  =
+L? %  /Do you want to show
+documents uploaded by bidders to all
+bidders participated in bid?
+Yes (Documents submitted as part of a clarification or
+representation during the tender/bid process will also be
+displayed to other participated bidders after log in)
+P   < / Minimum number of
+bids required to disable automatic bid
+extension
+3
+H  <, 7     -
+Number of days for which Bid
+would be auto-extended
+3
+FJ  =  =   /
+Number of Auto Extension count
+2
+Past Performance
+80 %
+U%  =E =/Bid to RA enabled
+Yes
+U%  V /RA Qualication Rule
+50% Lowest Priced Technically Qualified Bidders
+Type of Bid
+Two Packet Bid
+W    'Y
+Time allowed for Technical
+Clarifications during technical evaluation
+2 Days
+8 P (Z 8 : /
+JH I)/Inspection Required (By
+Empanelled Inspection Authority / Agencies
+pre-registered with GeM)
+No
+W / Estimated Bid Value
+6000000
+W Z/Evaluation Method
+Total value wise evaluation
+Arbitration Clause
+No
+Mediation Clause
+No
+Bid Details
+EMD Detail
+L/Advisory Bank
+State Bank of India
+EMD Amount
+120000
+2 / 15
+
+--- PAGE 3 ---
+ePBG Detail
+L/Advisory Bank
+State Bank of India
+ePBG Percentage(%)
+5.00
+P  () /Duration of ePBG
+required (Months).
+62
+a).   .      `           % ' :'
+L aUH
+EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document
+for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and
+Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this
+Policy.
+b).    ,     , b  8 J  = / EMD & Performance security should be
+in favour of Beneficiary, wherever it is applicable.
+c).     b  8 J  = / Earnest Money Deposit (EMD) shall also be accepted by
+the buyer in the form of a surety bond.
+b /Beneficiary :
+Finance Officer
+Department of Electricity (Supply Service Section), Infront of S.Z. Hall, Aligarh Muslim University, Aligarh (U.P.)
+Finance Officer, Aligarh Muslim University)
+Bid splitting not applied.
+MII Purchase Preference
+MII Purchase Preference
+Yes
+E   J :, =
+W L1+X%    J  / Purchase
+Preference to MII sellers availabele upto price
+within L1+X%
+20
+J :    
+Maximum Percentage of Bid
+quantity for MII purchase preference
+50
+2017    F 1/F 2  '
+16.09.2020 (-    ) / Allow
+participation only from Class 1/Class 2 local
+suppliers as per the Public
+procurement(Preference to Make-in-india) order
+2017 date 16.09.2020(as amended and
+applicable time to time)
+Yes, in compliance with the MII ORDER : DPIIT Order(as
+amended and applicable time to time)
+3 / 15
+
+--- PAGE 4 ---
+MSE Purchase Preference
+MSE Purchase Preference
+Yes
+g   i   %/ :
+J :, =  W L1+X% /
+Purchase Preference to MSE OEMs/ Service
+Provider available upto price within L1+X%
+15
+g   i   %/ :
+J :    
+Percentage of Bid quantity/amount for
+MSE OEMs/ Service Provider Purchase preference
+25
+1. If the bidder is a Micro or Small Enterprise (MSE) as per latest orders issued by Ministry of MSME, the bidder
+shall be relaxed from the eligibility criteria of "Bidder Turnover" as defined above subject to meeting of quality
+and technical specifications. If the bidder itself is MSE OEM of the offered products, it would be relaxed from the
+OEM Average Turnover" criteria also subject to meeting of quality and technical specifications. The bidder
+seeking Relaxation from Turnover, shall upload the supporting documents to prove his eligibility for Relaxation.
+2. The minimum average annual financial turnover of the bidder during the last three years, ending on 31st
+March of the previous financial year, should be as indicated above in the bid document. Documentary evidence in
+the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant /
+Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the
+date of constitution / incorporation of the bidder is less than 3-year-old, the average turnover in respect of the
+completed financial years after the date of constitution shall be taken into account for this criteria.
+3. Experience Criteria: In respect of the filter applied for experience criteria, the Bidder or its OEM of the product
+offered in the bid {themselves or through reseller(s)} should have regularly, manufactured and supplied same or
+similar Category Products to any Central / State Govt Organization / PSU for number of Financial years as
+indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery
+acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity
+during each of the Financial year. In case of bunch bids, the category of primary product having highest value
+should meet this criterion.
+4. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product
+during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid
+document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a
+certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period
+shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old,
+the average turnover in respect of the completed financial years after the date of constitution shall be taken into
+account for this criteria.
+5. Preference to Make In India products (For bids < 200 Crore):Preference shall be given to Class 1 local supplier
+as defined in public procurement (Preference to Make in India), Order 2017 as amended from time to time and its
+subsequent Orders/Notifications issued by concerned Nodal Ministry for specific Goods/Products. The minimum
+local content to qualify as a Class 1 local supplier is denoted in the bid document. If the bidder wants to avail the
+Purchase preference, the bidder must upload a certificate from the OEM regarding the percentage of the local
+content and the details of locations at which the local value addition is made along with their bid, failing which
+no purchase preference shall be granted. In case the bid value is more than Rs 10 Crore, the declaration relating
+to percentage of local content shall be certified by the statutory auditor or cost auditor, if the OEM is a company
+and by a practicing cost accountant or a chartered accountant for OEMs other than companies as per the Public
+Procurement (preference to Make-in -India) order 2017 dated 04.06.2020. Only Class-I and Class-II Local suppliers
+as per MII order dated 4.6.2020 will be eligible to bid. Non - Local suppliers as per MII order dated 04.06.2020 are
+not eligible to participate. However, eligible micro and small enterprises will be allowed to participate .The
+buyers are advised to refer the OM No.F.1/4/2021-PPD dated 18.05.2023.
+OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy
+for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017
+and its subsequent Orders/Notifications issued by concerned Ministry .Benefits of MSE will be allowed only if
+seller/service provider is validated on-line in GeM profile as well as validated and approved by Buyer after
+evaluation of documents submitted.
+6. Purchase preference to Micro and Small Enterprises (MSEs): Purchase preference will be given to MSEs
+4 / 15
+
+--- PAGE 5 ---
+having valid Udyam Certificate and whose credentials are validated online through Udyam Registration portal as
+defined in Public Procurement Policy for Micro and Small Enterprises (MSEs) Order, 2012 dated 23.03.2012 issued
+by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned
+Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the
+manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service
+provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and
+Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any
+purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in
+respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on
+documentary evidence submitted in case of product bids, whereas in case of services the eligibility is
+automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected
+by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given
+opportunity to match L-1 price and contract will be awarded for 25% (selected by Buyer) percentage of total
+quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of
+Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public
+Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated
+on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted.
+7. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and
+for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc.
+This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any
+impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of
+quoted prices which would be determined by the buyer based on its own assessment of reasonableness and
+based on competitive prices received in Bid / RA process.
+8. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or
+similar Category Products for 80% of bid quantity, in at least one of the last three Financial years before the bid
+opening date to any Central / State Govt Organization / PSU. Copies of relevant contracts (proving supply of
+cumulative order quantity in any one financial year) to be submitted along with bid in support of quantity
+supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having
+highest bid value should meet this criterion.
+9. Reverse Auction would be conducted amongst first 50% of the technically qualified bidders arranged in the
+order of prices from lowest to highest. Number of sellers eligible for participating in RA would be rounded off to
+next higher integer value if number of technically qualified bidders is odd (e.g. if 7 bids are technically qualified,
+then RA will be conducted amongst L-1 to L-4). In case number of technically qualified bidders are 2 or 3, RA will
+be between all without any elimination. If Buyer has chosen to split the bid amongst N sellers, then minimum N
+sellers would be taken to RA round. In case Primary products of only one OEM are left in contention for
+participation in RA based on lowest 50% bidders qualifying for RA, the number of sellers qualifying for RA would
+be increased to get at least products of one more OEM (directly participated or through its reseller) if available.
+Further, if bid(s) of any seller(s) eligible for MSE preference is / are coming within price band of 15% of Non MSE
+L-1 or if bid of any seller(s) eligible for Make in India preference is / are coming within price band of 20% of non
+MII L-1, then such MSE / Make in India seller shall also be allowed to participate in the RA process.
+Power Transformer, Oil Immersed Type ( 1 pieces )
+E ( 1  ( 2  ' %%  j J % :;    P/Minimum 50% and 20% Local
+Content required for qualifying as Class 1 and Class 2 Local Supplier respectively)
+Y /Technical Specifications
+Y   / As per GeM Category Specication
+Specication
+Y   /Specification
+Name
+P  W /Bid Requirement
+Allowed Values)
+RATING
+Rated Voltage - HV (in KV)
+33
+Rated Voltage - LV (in kV)
+11
+Maximum system voltage -
+HV (in kV)
+12, 24, 36, 72.5, 145, 245, 420, 800, 3.6, 7.2
+Maximum system voltage -
+LV (in kV)
+0.25, 0.46, 7.2, 12, 36, 72.5, 145, 245
+5 / 15
+
+--- PAGE 6 ---
+Rated power (in MVA)
+5
+No. of Phase
+3
+Frequency
+50 Hz,  5%
+GENERIC
+Conformity of the
+specification
+IS:2026 (Part 1) : 2011 latest
+Designed for
+Outdoor
+Installation, Testing and
+Demonstration
+Yes
+INSULATION LEVEL
+Insulation Levels, Dielectric
+Tests and External
+Clearances in Air
+as per IS: 2026 Part 3: 2009 latest
+Standard rated short
+duration power-frequency
+withstand voltage, r.m.s
+value (in kV)
+70 (for 33 KV)
+Standard rated lightning
+impulse withstand voltage
+in kV, peak)
+170
+WINDING
+Winding insulation
+Class A
+Connection symbol
+Dyn 11, Star / Star (YNyno), Not applicable, HV- Star,
+Delta LV- star, Delta
+Terminals of all windings
+Out of the tank through bushings for external
+connections
+Material of barrier
+insulation including spacers
+High Density Press board
+TAP CHANGER
+Type of Tap Changer
+On Load
+Winding tapped at
+HV
+No. of tappings (in Nos.)
+17, 9, NA, 16 (Excluding normal), 5
+Range of tappings
+10% to -10% in equal seps of 1.25%, +5% to-15% in
+equal seps of 1.25%, +5% to-5% in equal seps of
+7.5%, NA, Tap range : - 15% to + 5% Rate of steps :
+1.25 %of 132kv, (?) 9 % to (+) 3%
+CONSTRUCTION
+Material of core
+CRGO (ColdRolled GrainOriented steel)
+The maximum flux density
+in any part of the cores and
+yoke at normal voltage and
+frequency
+1.5 Tesla
+Type of cooling
+ONAN
+Transformer filled with oil
+Yes
+Method of system earthing
+LV Winding: Solidly earthed
+Type of oil preservation
+system
+Conservator type
+Specication
+Y   /Specification
+Name
+P  W /Bid Requirement
+Allowed Values)
+6 / 15
+
+--- PAGE 7 ---
+Temperature rise limit - Top
+oil measured by
+thermometer
+50 deg. C
+Temperature rise limit -
+Winding temperature by
+resistance
+55 deg. C
+Percentage of impedance
+voltage on normal tap and
+MVA base at 75 deg. C
+corresponding to HV/ LV
+rating (in %)
+6.25
+No Load Losses (Fixed Loss)
+Maximum (in KW)
+5.5
+Load losses at 75C,
+Maximum ( in KW)
+16, 23, 36, 40, 50, 65, 130, 185, 80, 90, 95, 110, 125,
+140, 200, 245, 260, 400, 440, 450, 500
+Minium Creppage Distance
+in mm)
+HV-900 mm, LV-300 mm, 25 mm per KV, 31 mm per
+KV, 35 mm per KV
+TRANFORMER TANK
+Transformer tank
+construction shall conform
+in all respect to
+Clause 15 of IS 1180(Part1):2014.
+Transformer tank top cover
+Detachable with bolted flanged gasket joint
+The surface of the cover
+Suitable sloped
+The transformer tank
+supported on steel structure
+ADD ON ITEMS
+Oil conservator tank (in
+Nos.)
+1
+Buchholz Relay
+1
+Oil Temperature Indicator
+OTI) (in Nos.)
+1
+Winding Temperature
+indicator (WTI) (in Nos.)
+1
+Pressure Relief Device (in
+Nos.)
+1
+Oil Level Indicator (in Nos.)
+1
+Silica Gel Breather with
+Silica Gel (in Nos.)
+1
+Drain Valve on transformer
+tank (in Nos.)
+1
+Filter Valve on transformer
+tank (in Nos.)
+1
+Oil sampling valve on
+transformer tank (in Nos.)
+1
+Air release plug (in Nos.)
+15 mm NB 1 no.
+Specication
+Y   /Specification
+Name
+P  W /Bid Requirement
+Allowed Values)
+7 / 15
+
+--- PAGE 8 ---
+Lifting eyes or lugs for the
+top cover, core and coils
+and for the complete
+transformer
+Yes
+Tank earthing terminals
+with associated nuts and
+bolts for connections to
+grounding strip
+2 sets
+HV Bushings according to
+highest system voltage (in
+Nos.)
+3 (Porcelain)
+LV Bushings according to
+highest system voltage (in
+Nos.)
+2 (Porcelain), 3 (Porcelain), 0, 1 No. Porcelain with
+metal parts and gaskets
+Terminal arrangement: for
+HV/LV bushings with arcing
+horns
+Yes, No
+Suitable terminal connector
+for HV & LV terminal for
+holding Conductor
+Yes. Suitable for Panther type
+Bus Bars
+Copper at LV side, No
+Cable termination box
+1 No. at LV side, No, 1 No. at HV side and 1 No. at LV
+side
+Arrangement for Auxilary
+supply voltage for
+For Alarm, For Relays, NA
+Marshalling box with
+required glands, locks,
+glass door, terminal Board,
+heater with switch,
+illumination lamp with
+switch etc to accommodate
+temperature indicators
+terminal blocks etc
+1
+Ingress protection for
+Marshalling Box
+IP 55
+Padlocks and locking key
+arrangements for
+Mrashalling box
+Foundation bolts for wheel
+locking devices of
+Transformer
+Yes
+Bi-metallic terminal
+connector/ clamp/ washers
+suitable for fixing to
+bushing terminals
+Yes, No
+Other requrements
+Rating Plate
+Agreed for unloading of
+transformer at site
+Yes
+Specication
+Y   /Specification
+Name
+P  W /Bid Requirement
+Allowed Values)
+8 / 15
+
+--- PAGE 9 ---
+SPECIAL TEST
+Agreed to furnish special
+test reports as per
+Cl.10.1.3 of IS:2026 (Part 1) latest, NA
+Test reports for dielectric
+special tests
+Yes, No
+Test report for
+determination of
+capacitances winding to
+earth, and between
+windings
+Yes, No
+Test report for
+determination of transient
+voltage transfer
+characteristics
+Yes, No
+Test reports for
+measurement of zero
+sequence impedance (s) on
+three phase transformers
+Yes, No
+Test report for
+determination of sound
+levels
+Yes, No
+Test report for
+measurement of harmonics
+of the no load current
+Yes, No, Yes. Including Contact Resistance Test (<2
+miliohm)
+Test report for
+measurement of the power
+taken by the fan and oil
+pump motors
+Yes, No, Yes. Including Measurement of Impedance
+voltage at highest rated and lowest voltage taps
+Test report for
+measurement of insulation
+resistance to earth of the
+windings and or
+measurement of dissipation
+factor of the insulation
+system capacitances
+Yes, No, Yes. Including Ratio and high voltage
+magnetisation current test.
+CERTIFICATIONS
+Agreed for stage inspection
+as and when required by
+buyer / consingee
+Yes as per buyer requirements
+Agreed to furnish
+Guaranteed Technical
+Particulars (GTP) and
+complete drawings of
+Power Transformer as and
+when required by buyer /
+consignee
+Yes
+Agreed to furnish routine
+test reports to buyer /
+consingee on demand
+as per Cl.10.1.1 of IS:2026 (Part 1) latest
+Specication
+Y   /Specification
+Name
+P  W /Bid Requirement
+Allowed Values)
+9 / 15
+
+--- PAGE 10 ---
+Availability of Type test
+report from Central
+Government/NABL/ILAC
+accridiated laoratory to
+prove conformity of the
+specification
+Yes, No, as per Annexure-A attached for Coal India
+Agreed to furnish routine
+and type tet reports for
+porcelain bushings
+Yes, No
+Specication
+Y   /Specification
+Name
+P  W /Bid Requirement
+Allowed Values)
+l    '   7' ()   / Installation Commissioning and Testing (ICT)
+details for the above item:
+of Product Cost Payable on Product Delivery
+70%
+Min Cost Allocation for ICT as a % of product cost
+30%
+Number of days allowed for ICT after site readiness
+communication to seller
+10 Days
+U=n    /Consignees/Reporting Officer and Quantity
+E../S.N
+o.
+U=n
+Consignee
+Reporting/Officer
+Address
+Quantity
+Delivery
+Days
+1
+Mohd. Amir
+202002,Supply Service Section
+D/o Electricity Near S Z Hall
+Aligarh Muslim University
+1
+45
+E I      p/Buyer Added Bid Specific Terms and Conditions
+1. Generic
+OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up
+to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to
+increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at
+the contracted rates. The delivery period of quantity shall commence from the last date of original
+delivery order and in cases where option clause is exercised during the extended delivery period the
+additional time shall commence from the last date of extended delivery period. The additional delivery
+time shall be (Increased quantity  Original quantity)  Original delivery period (in days), subject to
+minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the
+original delivery period. The Purchaser may extend this calculated delivery duration up to the original
+delivery period while exercising the option clause. Bidders must comply with these terms.
+2. Buyer Added Bid Specific ATC
+10 / 15
+
+--- PAGE 11 ---
+Buyer uploaded ATC document Click here to view the file.
+3. Generic
+Bidder financial standing: The bidder should not be under liquidation, court receivership or similar
+proceedings, should not be bankrupt. Bidder to upload undertaking to this effect with bid.
+4. Generic
+Bidders shall quote only those products (Part of Service delivery) in the bid which are not obsolete in the
+market and has at least 7 years residual market life i.e. the offered product shall not be declared end-of-
+life by the OEM before this period.
+5. Generic
+Bidders are advised to check applicable GST on their own before quoting. Buyer will not take any
+responsibility in this regards. GST reimbursement will be as per actuals or as per applicable rates
+whichever is lower), subject to the maximum of quoted GST %.
+6. Generic
+Experience Criteria: The Bidder or its OEM {themselves or through reseller(s)} should have regularly,
+manufactured and supplied same or similar Category Products to any Central / State Govt Organization /
+PSU for 3 years before the bid opening date. Copies of relevant contracts to be submitted along with bid
+in support of having supplied some quantity during each of the year. In case of bunch bids, the primary
+product having highest value should meet this criterion.
+7. Generic
+Data Sheet of the product(s) offered in the bid, are to be uploaded along with the bid documents. Buyers
+can match and verify the Data Sheet with the product specifications offered. In case of any unexplained
+mismatch of technical parameters, the bid is liable for rejection.
+8. Generic
+Manufacturer Authorization:Wherever Authorised Distributors/service providers are submitting the
+bid, Authorisation Form /Certificate with OEM/Original Service Provider details such as name, designation,
+address, e-mail Id and Phone No. required to be furnished along with the bid
+9. Generic
+While generating invoice in GeM portal, the seller must upload scanned copy of GST invoice and the
+screenshot of GST portal confirming payment of GST.
+10. Generic
+1. The Seller shall not assign the Contract in whole or part without obtaining the prior written consent of
+buyer.
+2. The Seller shall not sub-contract the Contract in whole or part to any entity without obtaining the prior
+written consent of buyer.
+3. The Seller shall, notwithstanding the consent and assignment/sub-contract, remain jointly and severally
+liable and responsible to buyer together with the assignee/ sub-contractor, for and in respect of the due
+performance of the Contract and the Sellers obligations there under.
+11. Generic
+Without prejudice to Buyers right to price adjustment by way of discount or any other right or remedy
+available to Buyer, Buyer may terminate the Contract or any part thereof by a written notice to the Seller,
+if:
+i) The Seller fails to comply with any material term of the Contract.
+ii) The Seller informs Buyer of its inability to deliver the Material(s) or any part thereof within the
+stipulated Delivery Period or such inability otherwise becomes apparent.
+iii) The Seller fails to deliver the Material(s) or any part thereof within the stipulated Delivery Period
+11 / 15
+
+--- PAGE 12 ---
+and/or to replace/rectify any rejected or defective Material(s) promptly.
+iv) The Seller becomes bankrupt or goes into liquidation.
+v) The Seller makes a general assignment for the benefit of creditors.
+vi) A receiver is appointed for any substantial property owned by the Seller.
+vii) The Seller has misrepresented to Buyer, acting on which misrepresentation Buyer has placed the
+Purchase Order on the Seller.
+12. Scope of Supply
+Scope of supply (Bid price to include all cost components) : Supply Installation Testing and
+Commissioning of Goods
+13. Turnover
+Bidder Turn Over Criteria: The minimum average annual financial turnover of the bidder during the last
+three years, ending on 31st March of the previous financial year, should be as indicated in the bid
+document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a
+certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the
+relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the
+bidder is less than 3 year old, the average turnover in respect of the completed financial years after the
+date of constitution shall be taken into account for this criteria.
+14. Turnover
+OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product
+during the last three years, ending on 31st March of the previous financial year, should be as indicated in
+the bid document. Documentary evidence in the form of certified Audited Balance Sheets of relevant
+periods or a certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for
+the relevant period shall be uploaded with the bid. In case the date of constitution / incorporation of the
+OEM is less than 3 year old, the average turnover in respect of the completed financial years after the
+date of constitution shall be taken into account for this criteria. In case of bunch bids, the OEM of
+CATEGORY RELATED TO primary product having highest bid value should meet this criterion.
+15. OEM
+IMPORTED PRODUCTS: In case of imported products, OEM or Authorized Seller of OEM should have a
+registered office in India to provide after sales service support in India. The certificate to this effect should
+be submitted.
+16. Inspection
+Nominated Inspection Agency: On behalf of the Buyer organization, any one of the following
+Inspection Agency would be conducting inspection of stores before acceptance:
+Pre-dispatch Inspection at Seller Premises (applicable only if pre-dispatch inspection clause has been
+selected in ATC):
+As decided by the competent Authority
+Post Receipt Inspection at consignee site before acceptance of stores:
+As decided by the competent Authority
+17. Certificates
+Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the
+Bid document, ATC and Corrigendum if any.
+18. Certificates
+Material Test Certificate Should Be Sent Along with The Supply. The Material Will Be Checked by Buyers
+Lab & the Results of the Lab will be the Sole Criteria for Acceptance of the Item.
+19. Certificates
+12 / 15
+
+--- PAGE 13 ---
+The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test
+certificate, approval certificates and other certificates as prescribed in the Product Specification given in
+the bid document.
+20. Certificates
+ISO 9001: The bidder or the OEM of the offered products must have ISO 9001 certification.
+21. Warranty
+Warranty period of the supplied products shall be 5 years from the date of final acceptance of goods or
+after completion of installation, commissioning & testing of goods (if included in the scope of supply), at
+consignee location. OEM Warranty certificates must be submitted by Successful Bidder at the time of
+delivery of Goods. The seller should guarantee the rectification of goods in case of any break down during
+the guarantee period. Seller should have well established Installation, Commissioning, Training,
+Troubleshooting and Maintenance Service group in INDIA for attending the after sales service. Details of
+Service Centres near consignee destinations are to be uploaded along with the bid.
+22. Warranty
+Over and above the normal Warranty terms as per GeM GTC, the successful bidder / OEM shall have to
+provide Comprehensive Warranty during the entire Standard warranty period as per contract. : The
+comprehensive warranty shall be covering the following scope
+Full Functioning of the equipment
+Upload an undertaking with the bid confirming compliance by the bidder if Bidder is taking onus of this
+compliance. In case OEM is taking onus of this compliance, OEM undertaking is to be uploaded along with
+Bidder undertaking)
+23. Warranty
+Successful bidder will have to ensure that adequate number of dedicated technical service personals /
+engineers are designated / deployed for attending to the Service Request in a time bound manner and for
+ensuring Timely Servicing / rectification of defects during warranty period, as per Service level agreement
+indicated in the relevant clause of the bid.
+24. Past Project Experience
+Proof for Past Experience and Project Experience clause: For fulfilling the experience criteria any
+one of the following documents may be considered as valid proof for meeting the experience criteria:a.
+Contract copy along with Invoice(s) with self-certification by the bidder that service/supplies against the
+invoices have been executed.b. Execution certificate by client with contract value.c. Any other document
+in support of contract execution like Third Party Inspection release note, etc.Proof for Past Experience and
+Project Experience clause: For fulfilling the experience criteria any one of the following documents may be
+considered as valid proof for meeting the experience criteria:a. Contract copy along with Invoice(s) with
+self-certification by the bidder that service/supplies against the invoices have been executed.b. Execution
+certificate by client with contract value.c. Any other document in support of contract execution like Third
+Party Inspection release note, etc.
+25. Forms of EMD and PBG
+Bidders can also submit the EMD with Payment online through RTGS / internet banking in Beneficiary
+name
+Finance Officer, Aligarh Muslim University
+Account No.
+10612177094
+IFSC Code
+SBIN0005555
+Bank Name
+State Bank of India
+Branch address
+AMU Branch, Aligarh
+13 / 15
+
+--- PAGE 14 ---
+Bidder to indicate bid number and name of bidding entity in the transaction details field at the time of on-
+line transfer. Bidder has to upload scanned copy / proof of the Online Payment Transfer along with bid.
+26. Forms of EMD and PBG
+Successful Bidder can submit the Performance Security in the form of Payment online through RTGS /
+internet banking also (besides PBG which is allowed as per GeM GTC). On-line payment shall be in
+Beneficiary name
+Finance Officer, Aligarh Muslim University
+Account No.
+10612177094
+IFSC Code
+SBIN0005555
+Bank Name
+State Bank of India
+Branch address
+AMU Branch, Aligarh
+Successful Bidder to indicate Contract number and name of Seller entity in the transaction details field at
+the time of on-line transfer. Bidder has to upload scanned copy / proof of the Online Payment Transfer in
+place of PBG within 15 days of award of contract.
+27. Financial Criteria
+NET WORTH: Net Worth of the OEM should be positive as per the last audited financial statement.
+Disclaimer
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+14 / 15
+
+--- PAGE 15 ---
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+This Bid is also governed by the General Terms and Conditions
+26  % J               :   J
+J           
+8 :     J               =
+r ;         %   /In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+Thank You---
+15 / 15

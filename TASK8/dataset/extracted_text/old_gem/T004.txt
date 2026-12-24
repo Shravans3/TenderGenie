@@ -1,0 +1,340 @@
+
+--- PAGE 1 ---
+Bid Details
+Bid End Date/Time
+23-12-2026 15:00:00
+Bid Opening
+Date/Time
+24-12-2026 15:00:00
+Bid Offer
+Validity (From End Date)
+180 (Days)
+Ministry/State Name
+Ministry Of Earth Sciences
+Department Name
+Department Of Earth Sciences
+Organisation Name
+Earth Sciences Secretariate
+Office Name
+Indian National Centre For Ocean Information Servi
+Contact details of
+Grievance redressal
+HOD Email id :bala@incois.gov.in
+Buyer Email id: rvgiridhar@incois.gov.in
+Item Category
+GlobalTenderCategory (Q3)
+Global Tender Title
+Supply of Spares for Slocum Autonomous Underwater
+Gliders
+0  %   6
+MSE Relaxation for Years of
+Experience and Turnover
+No
+0  %   6
+Startup Relaxation for Years of
+Experience and Turnover
+No
+7    '/Document required
+from seller
+Certificate (Requested in ATC),Additional Doc 1 (Requested
+in ATC),Compliance of BoQ specification and supporting
+document
+In case any bidder is seeking exemption from Experience /
+Turnover Criteria, the supporting documents to prove his
+eligibility for exemption must be uploaded for evaluation by
+the buyer
+9  ; <  =  ';
+Do you want to show
+documents uploaded by bidders to all
+bidders participated in bid?
+Yes (Documents submitted as part of a clarification or
+representation during the tender/bid process will also be
+displayed to other participated bidders after log in)
+B/Bid Number: GEM/2026/B/8343233
+Dated: 05-12-2026
+J  ' / Global Tender Document
+This Global Tender Bid is governed by General Terms and Conditions of Global Tender
+1 / 7
+
+--- PAGE 2 ---
+M   B / Minimum number of
+bids required to disable automatic bid
+extension
+1
+B, *     -
+Number of days for which Bid
+would be auto-extended
+10
+9>  =  =   /
+Number of Auto Extension count
+1
+6/Type of Bid
+Two Packet Bid
+S / Allowed Terms of
+delivery
+CIP/DAP/DDP Hyderabad India prices for the above items in
+case of placement of order on foreign firm. Else FOR, INCOIS
+in case of placement of an order with an Indian firm.
+S / Payment terms
+Payment Terms for this Global Single Tender Enquiry is in
+Section 06 Clause a, of ATC
+T    'V
+Time allowed for Technical
+Clarifications during technical evaluation
+7 Days
+T W/Evaluation Method
+Total value wise evaluation
+X '  M  / Financial
+Document Required
+Yes
+Y' /Arbitration Clause
+Yes (Arbitration clause document) as per DoE OM
+No.F.1/2/2024-PPD dated 03.06.2024 Arbitration should not
+be routinely included in contracts
+Mediation Clause
+Yes (Mediation clause document) as per DoE OM
+No.F.1/2/2024-PPD dated 03.06.2024 mediation clause
+should not be routinely included in contracts and pre-
+litigation mediation can be taken up without any such
+clause also
+Bid Details
+EMD Detail
+M/Required
+No
+ePBG Detail
+M/Required
+No
+Bid splitting not applied.
+MSE Purchase Preference
+2 / 7
+
+--- PAGE 3 ---
+MSE Purchase Preference
+No
+6  :/Details of the Competent Authority for MSE
+6  /Name of Competent
+Authority
+Dr T M Balakrishnan Nair
+6  /Designation of Competent
+Authority
+Director INCOIS
+6  %//6/Oce /
+Department / Division of Competent Authority
+INCOIS
+B/CA Approval Number
+65/2026
+6  /Competent Authority
+Approval Date
+25-11-2026
+6 < 6   '  *[\
+Brief Description of the Approval Granted
+by Competent Authority
+Approval Granted by Competent Authority to Float Global
+Tender Enquiry
+Competent Authority Approval for not opting Micro and Small Enterprises Preference : View Document
+MII Purchase Preference
+MII Purchase Preference
+No
+6  :/Details of the Competent Authority for MII
+6  %//6/Oce /
+Department / Division of Competent Authority
+INCOIS
+B/CA Approval Number
+65/2026
+6  /Competent Authority
+Approval Date
+02-12-2026
+6 < 6   '  *[\
+Brief Description of the Approval Granted
+by Competent Authority
+Approval Granted by Competent Authority to Float Global
+Tender Enquiry
+Competent Authority Approval for not opting Make In India Preference : View Document
+1. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and
+for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc.
+This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any
+impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of
+quoted prices which would be determined by the buyer based on its own assessment of reasonableness and
+based on competitive prices received in Bid / RA process.
+9 >  =   M /Excel Upload Required :
+PRICE BID - 1796216200.xlsx
+GlobalTenderCategory
+3 / 7
+
+--- PAGE 4 ---
+7 ] / Buyer Template
+Download
+7 <      S/Buyer Added Bid Specific Terms and Conditions
+1. Generic
+OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up
+to 25 percent of bid quantity at the time of placement of contract. The purchaser also reserves the right to
+increase the ordered quantity up to 25% of the contracted quantity during the currency of the contract at
+the contracted rates. The delivery period of quantity shall commence from the last date of original
+delivery order and in cases where option clause is exercised during the extended delivery period the
+additional time shall commence from the last date of extended delivery period. The additional delivery
+time shall be (Increased quantity  Original quantity)  Original delivery period (in days), subject to
+minimum of 30 days. If the original delivery period is less than 30 days, the additional time equals the
+original delivery period. The Purchaser may extend this calculated delivery duration up to the original
+delivery period while exercising the option clause. Bidders must comply with these terms.
+2. Buyer Added Bid Specific ATC
+Buyer Added text based ATC clauses
+Supply of Spares, Replacement Sensors, Consumables, and Accessories for Slocum Aut
+onomous Underwater Gliders along with 01 year standard warranty at INCOIS, Hyderab
+ad from M/s Teledyne Webb Research, USA.
+Eligibility Criteria:
+i.          Proprietary Procurement & Bidder Eligibility : This is a Single Global
+Tender Enquiry issued strictly to, M/s Teledyne Webb Research, USA , for Supply of Sp
+ares, Replacement Sensors, Consumables, and Accessories for Slocum Autonomous
+Underwater Gliders along with 01 year standard warranty at INCOIS, Hyderabad.
+ii.          Disqualification of Unsolicited Bids: Bids received from any other firm, cont
+ractor, or vendor will be treated as unsolicited, non-responsive, and will be automatic
+ally
+disqualied
+at
+the
+technical
+evaluation
+stage
+without
+any
+further
+correspondence.
+iii.          Governing Terms: Apart from the specic terms and conditions explicitly deta
+iled in this tender enquiry document, all other operational, commercial, and legal ter
+ms and conditions shall be strictly governed by the GeM General Terms and Condition
+s (GTC). In case of any contradiction, the specific terms of this enquiry shall prevail.
+a)    Payment Terms
+In case of placement of Purchase order on Indian firm :
+90% of the total contract value will be released upon successful delivery and acceptance of
+material at INCOIS, Hyderabad along with original Ink signed commercial invoice and warra
+4 / 7
+
+--- PAGE 5 ---
+nty undertaking.
+The balance 10% shall be released upon successful completion of warranty period, or again
+st submission of 110% of equivalent Advance Bank Guarantee (ABG) valid for a period of 1
+4 months from the date of acceptance of the material.
+In case of placement  of Purchase order on foreign  firm:
+90% of the contract value shall be released through Usance Letter of Credit against submis
+sion of Proforma Invoice, Order Acceptance, LC guidelines and other supporting documents
+The balance 10% shall be released through wire transfer upon successful completion of war
+ranty period, or against submission of 110% of  equivalent Advance Bank Guarantee (ABG)
+for a period of 14 months from the date of acceptance of the material.
+All bank charges outside India shall be borne by the supplier, while bank charges within In
+dia shall be borne by the purchaser.Net payment will be released after statutory deductio
+ns.
+Net payment will be released after statutory deductions.
+Delivery Period: within three (3) months from the date of acceptance of the Purchase
+Order/Contract.
+c)     Integrity Pact : The Pre-Contract Integrity Pact format on firms letter head duly signed
+and stamped by the authorized signatory are to enclose as per Annexure has to be upload
+ed by all the participating bidders as pre-qualification along with technical bid.
+However, the firm has to submit physical signed Integrity pact at the time of award of
+Contract as per Annexure on
+i.            On Rs. 200/- Indian non-judicial stamp paper in case of Indian Agents
+to a Foreign Company.
+ii.            On Companys Letter Head in case of Direct Foreign Bidder.
+Before award of the contract. The integrity pact will be monitored by IEMSs Constit
+uted by MoES:
+5 / 7
+
+--- PAGE 6 ---
+1)       Ms. Arti Bhatnagar, IDAS
+Retd.,)
+S6/4, Fourth Floor, DLF Ph
+ase III
+Sirus Road, Gurugram,
+Haryana 122010
+Email: msarti@rediffmail.
+com
+2)       Sh. Upamanyu Basu, IRS (
+IT) (Retd.)
+Flat No. 2568 (3rd floor), S
+chool Lane,
+Sector D, Pocket 2, Vasant
+Kunj New Delhi 110 070
+Email: upamanyubasu@gm
+ail.com
+3. Buyer Added Bid Specific ATC
+Buyer uploaded ATC document Click here to view the file.
+Disclaimer
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+6 / 7
+
+--- PAGE 7 ---
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+0  %    /This Bid is also governed by the General Terms and Conditions
+0   26  % >               6   >
+6     >               =
+c \         %   /In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+Thank You---
+7 / 7

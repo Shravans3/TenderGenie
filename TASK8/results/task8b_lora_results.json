@@ -1,0 +1,13 @@
+{
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "task": "8B",
+    "method": "LoRA",
+    "device": "CPU",
+    "training_examples": 35,
+    "epochs": 1,
+    "training_steps": 35,
+    "training_time_seconds": 1017.3702692985535,
+    "average_step_time_seconds": 29.06772197995867,
+    "peak_process_ram_mb": 8175.421875,
+    "trainable_parameters": 1081344
+}

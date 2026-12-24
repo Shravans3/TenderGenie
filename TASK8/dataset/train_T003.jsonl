@@ -1,0 +1,17 @@
+{"prompt":"What is the bid end date and time?","completion":"The bid ends on 27-11-2026 at 16:00:00."}
+{"prompt":"What is the bid opening date and time?","completion":"The bid opens on 28-11-2026 at 16:00:00."}
+{"prompt":"What is the bid validity period?","completion":"The bid validity period is 120 days."}
+{"prompt":"What is the EMD amount?","completion":"The EMD amount is INR 15,00,000. The document also lists USD 15,627, JPY 24,81,723 and EUR 13,742."}
+{"prompt":"Which bank is specified for EMD and ePBG?","completion":"State Bank of India is specified as the advisory bank."}
+{"prompt":"What is the ePBG percentage?","completion":"The ePBG percentage is 5%."}
+{"prompt":"What is the required ePBG duration?","completion":"The required ePBG duration is 7 months."}
+{"prompt":"Where must Indian firms deliver the items?","completion":"Indian firms must deliver the items to CHESS Hyderabad."}
+{"prompt":"Where must foreign firms deliver the items?","completion":"Foreign firms must deliver the items at CIP Hyderabad."}
+{"prompt":"What are the payment terms?","completion":"100% payment will be made after receipt and acceptance by the stores."}
+{"prompt":"Are MSE bidders eligible for experience and turnover relaxation?","completion":"No. MSE relaxation for experience and turnover is not allowed."}
+{"prompt":"Are startups eligible for experience and turnover relaxation?","completion":"No. Startup relaxation for experience and turnover is not allowed."}
+{"prompt":"Is MSE purchase preference available?","completion":"No. MSE purchase preference is not available in this tender."}
+{"prompt":"Is MII purchase preference available?","completion":"No. MII purchase preference is not available in this tender."}
+{"prompt":"Which documents must bidders provide?","completion":"Bidders must provide GST details, PAN, MSME or NSIC documents if applicable, and ECS details."}
+{"prompt":"What are the signing requirements for the bid documents?","completion":"Every page of the technical specification and bid document must be signed and sealed by the bidder's authorised person."}
+{"prompt":"What is the liquidated damages condition for delayed submission of the Performance Security Bond?","completion":"If the Performance Security Bond is not submitted within 30 days of receiving the Supply Order or signing the contract, the buyer may deduct 0.5% of the security deposit amount for every week or part thereof as liquidated damages. Beyond 60 days, the contract may be cancelled, with an EMD-equivalent penalty or debarment for up to two years."}

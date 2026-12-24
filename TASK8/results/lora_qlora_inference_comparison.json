@@ -1,0 +1,37 @@
+[
+    {
+        "question": "What is the bid end date and time?",
+        "lora_answer": "The bid ends on 2019-03-24T16:00:00.000Z.",
+        "lora_inference_time_seconds": 3.841561794281006,
+        "qlora_answer": "The bid ends on 2019-03-24T15:00:00.000 UTC.",
+        "qlora_inference_time_seconds": 8.855536460876465
+    },
+    {
+        "question": "What is the bid opening date and time?",
+        "lora_answer": "The bid opening date is 2019-03-24T16:00:00.000Z and the bid closing date is 2019-03-25T16:00:00.000Z.",
+        "lora_inference_time_seconds": 7.148900270462036,
+        "qlora_answer": "The bid opening date is 2019-03-24T16:00:00. The bid closing date is 2019-03-25T16:00:00. Bidder must submit a bid by this date. Bidder can access the web site at https://www.bidservice.com/submit-bid/. Bidder will receive an email notification of successful bid submission. Bidder should review all bids",
+        "qlora_inference_time_seconds": 27.862030029296875
+    },
+    {
+        "question": "What is the bid validity period?",
+        "lora_answer": "The bid validity period is 30 days.",
+        "lora_inference_time_seconds": 1.6439146995544434,
+        "qlora_answer": "The bid validity period is 3 months.",
+        "qlora_inference_time_seconds": 2.8396761417388916
+    },
+    {
+        "question": "What is the EMD amount?",
+        "lora_answer": "The EMD amount is $10,000.",
+        "lora_inference_time_seconds": 1.6178267002105713,
+        "qlora_answer": "The EMD amount is 10. 00.",
+        "qlora_inference_time_seconds": 3.7627806663513184
+    },
+    {
+        "question": "What is the required experience and turnover?",
+        "lora_answer": "The required experience for this position is 5 years of experience in a similar role. The turnover limit is 10%.",
+        "lora_inference_time_seconds": 3.19934344291687,
+        "qlora_answer": "The candidate must have at least 5 years of experience in a similar role. He/she should be able to work independently, as well as under supervision. He/she should also be able to handle multiple projects simultaneously. He/she should be able to manage his/her own team effectively. He/she should be able to communicate with clients and stakeholders. He/she should be able to follow up on tasks promptly. He/she should be able to adapt to change quickly. He/she should be able to perform other duties",
+        "qlora_inference_time_seconds": 27.251442670822144
+    }
+]

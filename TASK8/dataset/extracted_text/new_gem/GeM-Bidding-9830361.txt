@@ -1,0 +1,800 @@
+
+--- PAGE 1 ---
+Bid Details
+Bid End Date/Time
+28-10-2026 09:00:00
+Bid Opening
+Date/Time
+29-10-2026 09:00:00
+Bid Offer
+Validity (From End Date)
+100 (Days)
+Ministry/State Name
+Ministry Of Defence
+Department Name
+Department Of Military Affairs
+Organisation Name
+Indian Army
+Office Name
+Contact details of
+Grievance redressal
+HOD Email id :sajeshg.473k@gov.in
+Buyer Email id: vakratunda.900@nic.in
+Total Quantity
+1021
+Item Category
+Entry and Mid Level Desktop Computer (Q2) , Interactive
+Panels with CPU (Q2) , Ethernet Cables (Q2)
+3 1 )
+Minimum Average Annual Turnover of the
+bidder (For 3 Years)
+20 Lakh (s)
+3 1
+OEM Average Turnover (Last 3 Years)
+40 Lakh (s)
+56 
+Years of Past Experience Required for
+same/similar service
+3 Year (s)
+Turnover eligibility criteria
+To be verified by the buyer at the time of technical
+evaluation
+1    %     9:  /
+MSE Relaxation for Years Of Experience
+and Turnover
+Yes | Complete
+1  %   9
+Startup Relaxation for Years Of
+Experience and Turnover
+Yes | Complete
+Bid Number: GEM/2026/B/7981854
+Dated: 07-10-2026
+Bid Document
+1 / 14
+
+--- PAGE 2 ---
+E    '/Document required
+from seller
+Experience Criteria,Past Performance,Bidder
+Turnover,Certificate (Requested in ATC),OEM Authorization
+Certificate,OEM Annual Turnover
+In case any bidder is seeking exemption from Experience /
+Turnover Criteria, the supporting documents to prove his
+eligibility for exemption must be uploaded for evaluation by
+the buyer
+F  H I  <  'H
+J     H  <
+L? %  /Do you want to show
+documents uploaded by bidders to all
+bidders participated in bid?
+Yes (Documents submitted as part of a clarification or
+representation during the tender/bid process will also be
+displayed to other participated bidders after log in)
+P   ; / Minimum number of
+bids required to disable automatic bid
+extension
+3
+H  ;, 5     -
+Number of days for which Bid
+would be auto-extended
+3
+FJ  <  <   /
+Number of Auto Extension count
+1
+9% /Past Performance
+30 %
+U%  <E </Bid to RA enabled
+Yes
+U%  V /RA Qualication Rule
+50% Lowest Priced Technically Qualified Bidders
+9/Type of Bid
+Two Packet Bid
+9 X (/Primary product category
+Entry and Mid Level Desktop Computer
+Y    '[
+Time allowed for Technical
+Clarifications during technical evaluation
+2 Days
+6 P (\ 6 9 /
+JH I)/Inspection Required (By
+Empanelled Inspection Authority / Agencies
+pre-registered with GeM)
+No
+Y \/Evaluation Method
+Total value wise evaluation
+Arbitration Clause
+No
+Mediation Clause
+No
+Bid Details
+EMD Detail
+L/Advisory Bank
+State Bank of India
+EMD Amount
+120000
+2 / 14
+
+--- PAGE 3 ---
+ePBG Detail
+L/Advisory Bank
+State Bank of India
+9 (%)/ePBG Percentage(%)
+3.00
+P  () /Duration of ePBG
+required (Months).
+14
+a).   1      a           % ' 9'
+9       L bUH
+EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document
+for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and
+Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this
+Policy.
+b).    ,     , c  6 J  < / EMD & Performance security should be
+in favour of Beneficiary, wherever it is applicable.
+c).     c  6 J  < / Earnest Money Deposit (EMD) shall also be accepted by
+the buyer in the form of a surety bond.
+c /Beneficiary :
+GSO-1 (Trg)
+The Punjab Regimental Centre Ramgarh Cantt Ramgarh, Department of Military Affairs, Indian Army, Ministry of
+Defence
+Prabhakar Kumar)
+Bid splitting not applied.
+MII Purchase Preference
+MII Purchase Preference
+Yes
+E   J 9, <
+Y L1+X%    J  / Purchase
+Preference to MII sellers availabele upto price
+within L1+X%
+20
+J 9    
+9 / Maximum Percentage of Bid
+quantity for MII purchase preference
+50
+9)
+2017    F 1/F 2  '
+16.09.2020 (-    ) / Allow
+participation only from Class 1/Class 2 local
+suppliers as per the Public
+procurement(Preference to Make-in-india) order
+2017 date 16.09.2020(as amended and
+applicable time to time)
+Yes, in compliance with the MII ORDER : DPIIT Order(as
+amended and applicable time to time)
+MSE Purchase Preference
+3 / 14
+
+--- PAGE 4 ---
+MSE Purchase Preference
+Yes
+g   i   %/ 9
+J 9, <  Y L1+X% /
+Purchase Preference to MSE OEMs/ Service
+Provider available upto price within L1+X%
+15
+g   i   %/ 9
+J 9    
+9 / Percentage of Bid quantity/amount for
+MSE OEMs/ Service Provider Purchase preference
+25
+1. If the bidder is a Micro or Small Enterprise as per latest orders issued by Ministry of MSME, the bidder shall be
+relaxed from the eligibility criteria of "Experience Criteria" as defined above subject to meeting of quality and
+technical specifications. The bidder seeking Relaxation from Experience Criteria, shall upload the supporting
+documents to prove his eligibility for Relaxation.
+2. If the bidder is a Micro or Small Enterprise (MSE) as per latest orders issued by Ministry of MSME, the bidder
+shall be relaxed from the eligibility criteria of "Bidder Turnover" as defined above subject to meeting of quality
+and technical specifications. If the bidder itself is MSE OEM of the offered products, it would be relaxed from the
+OEM Average Turnover" criteria also subject to meeting of quality and technical specifications. The bidder
+seeking Relaxation from Turnover, shall upload the supporting documents to prove his eligibility for Relaxation.
+3. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of
+Experience Criteria" as defined above subject to their meeting of quality and technical specifications. The bidder
+seeking Relaxation from Experience Criteria, shall upload the supporting documents to prove his eligibility for
+Relaxation.
+4. If the bidder is a DPIIT registered Startup, the bidder shall be relaxed from the the eligibility criteria of "Bidder
+Turnover" as defined above subject to their meeting of quality and technical specifications. If the bidder is DPIIT
+Registered OEM of the offered products, it would be relaxed from the "OEM Average Turnover" criteria also
+subject to meeting of quality and technical specifications. The bidder seeking Relaxation from Turnover shall
+upload the supporting documents to prove his eligibility for Relaxation.
+5. The minimum average annual financial turnover of the bidder during the last three years, ending on 31st
+March of the previous financial year, should be as indicated above in the bid document. Documentary evidence in
+the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant /
+Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the
+date of constitution / incorporation of the bidder is less than 3-year-old, the average turnover in respect of the
+completed financial years after the date of constitution shall be taken into account for this criteria.
+6. Experience Criteria: In respect of the filter applied for experience criteria, the Bidder or its OEM of the product
+offered in the bid {themselves or through reseller(s)} should have regularly, manufactured and supplied same or
+similar Category Products to any Central / State Govt Organization / PSU for number of Financial years as
+indicated above in the bid document before the bid opening date. Copies of relevant contracts and delivery
+acceptance certificates like CRAC to be submitted along with bid in support of having supplied some quantity
+during each of the Financial year. In case of bunch bids, the category of primary product having highest value
+should meet this criterion.
+7. OEM Turn Over Criteria: The minimum average annual financial turnover of the OEM of the offered product
+during the last three years, ending on 31st March of the previous financial year, should be as indicated in the bid
+document. Documentary evidence in the form of certified Audited Balance Sheets of relevant periods or a
+certificate from the Chartered Accountant / Cost Accountant indicating the turnover details for the relevant period
+shall be uploaded with the bid. In case the date of constitution / incorporation of the OEM is less than 3 year old,
+the average turnover in respect of the completed financial years after the date of constitution shall be taken into
+account for this criteria.
+8. Preference to Make In India products (For bids < 200 Crore):Preference shall be given to Class 1 local supplier
+as defined in public procurement (Preference to Make in India), Order 2017 as amended from time to time and its
+subsequent Orders/Notifications issued by concerned Nodal Ministry for specific Goods/Products. The minimum
+local content to qualify as a Class 1 local supplier is denoted in the bid document. If the bidder wants to avail the
+Purchase preference, the bidder must upload a certificate from the OEM regarding the percentage of the local
+content and the details of locations at which the local value addition is made along with their bid, failing which
+no purchase preference shall be granted. In case the bid value is more than Rs 10 Crore, the declaration relating
+to percentage of local content shall be certified by the statutory auditor or cost auditor, if the OEM is a company
+and by a practicing cost accountant or a chartered accountant for OEMs other than companies as per the Public
+4 / 14
+
+--- PAGE 5 ---
+Procurement (preference to Make-in -India) order 2017 dated 04.06.2020. Only Class-I and Class-II Local suppliers
+as per MII order dated 4.6.2020 will be eligible to bid. Non - Local suppliers as per MII order dated 04.06.2020 are
+not eligible to participate. However, eligible micro and small enterprises will be allowed to participate .The
+buyers are advised to refer the OM No.F.1/4/2021-PPD dated 18.05.2023.
+OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of Concurrent application of Public Procurement Policy
+for Micro and Small Enterprises Order, 2012 and Public Procurement (Preference to Make in India) Order, 2017
+and its subsequent Orders/Notifications issued by concerned Ministry .Benefits of MSE will be allowed only if
+seller/service provider is validated on-line in GeM profile as well as validated and approved by Buyer after
+evaluation of documents submitted.
+9. Purchase preference to Micro and Small Enterprises (MSEs): Purchase preference will be given to MSEs
+having valid Udyam Certificate and whose credentials are validated online through Udyam Registration portal as
+defined in Public Procurement Policy for Micro and Small Enterprises (MSEs) Order, 2012 dated 23.03.2012 issued
+by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned
+Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the
+manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service
+provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and
+Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any
+purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in
+respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on
+documentary evidence submitted in case of product bids, whereas in case of services the eligibility is
+automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected
+by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given
+opportunity to match L-1 price and contract will be awarded for 25% (selected by Buyer) percentage of total
+quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of
+Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public
+Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated
+on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted.
+10. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and
+for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc.
+This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any
+impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of
+quoted prices which would be determined by the buyer based on its own assessment of reasonableness and
+based on competitive prices received in Bid / RA process.
+11. Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or
+similar Category Products for 30% of bid quantity, in at least one of the last three Financial years before the bid
+opening date to any Central / State Govt Organization / PSU. Copies of relevant contracts (proving supply of
+cumulative order quantity in any one financial year) to be submitted along with bid in support of quantity
+supplied in the relevant Financial year. In case of bunch bids, the category related to primary product having
+highest bid value should meet this criterion.
+12. Reverse Auction would be conducted amongst first 50% of the technically qualified bidders arranged in the
+order of prices from lowest to highest. Number of sellers eligible for participating in RA would be rounded off to
+next higher integer value if number of technically qualified bidders is odd (e.g. if 7 bids are technically qualified,
+then RA will be conducted amongst L-1 to L-4). In case number of technically qualified bidders are 2 or 3, RA will
+be between all without any elimination. If Buyer has chosen to split the bid amongst N sellers, then minimum N
+sellers would be taken to RA round. In case Primary products of only one OEM are left in contention for
+participation in RA based on lowest 50% bidders qualifying for RA, the number of sellers qualifying for RA would
+be increased to get at least products of one more OEM (directly participated or through its reseller) if available.
+Further, if bid(s) of any seller(s) eligible for MSE preference is / are coming within price band of 15% of Non MSE
+L-1 or if bid of any seller(s) eligible for Make in India preference is / are coming within price band of 20% of non
+MII L-1, then such MSE / Make in India seller shall also be allowed to participate in the RA process.
+Entry And Mid Level Desktop Computer ( 20 pieces )
+E ( 1  ( 2  ' %%  j J % 9:    P/Minimum 50% and 20% Local
+Content required for qualifying as Class 1 and Class 2 Local Supplier respectively)
+Technical Specifications
+As per GeM Category Specication
+5 / 14
+
+--- PAGE 6 ---
+Specication
+Specification
+Name
+P  Y /Bid Requirement
+Allowed Values)
+PROCESSOR
+Description of Stores
+Desktop Computer with Table Mount Monitor System
+with Compatible Chipset as per Processor Make with
+Minimum 6 USB Port
+Computer Type
+Mid Level
+Processor Number
+AMD Ryzen 5 5600G, Intel Core i5 12400 Or higher
+OPERATING SYSTEM
+Factory Pre-loaded
+Operating System by
+Desktop OEM
+Window 11 Professional
+MEMORY (RAM)
+RAM Size (Memory
+Card/Module) (in GB)
+Capacity to be installed in
+the System)
+16, 32 Or higher
+STORAGE
+Type of Storage Installed
+with the System
+NVMe-SSD
+SSD - Storage Capacity (in
+GB)
+1024, 2048 Or higher
+HDD - Storage Capacity (in
+GB)
+0 as SSD only Installed Or higher
+Monitor
+Availibility of Monitor
+Yes as per IS 13252 (Part 1)
+Screen Size (in CMs)
+68.1 - 73 (26.81" - 28.74")
+WARRANTY
+On Site OEM Warranty (in
+Year)
+5 Or higher
+Additional Specification Parameters - Entry And Mid Level Desktop Computer ( 20 pieces )
+Specification Parameter
+Name
+Bid Requirement (Allowed Values)
+Minimum Specification of
+Desktop PC
+i5, 13th Gen, 16 GB DDR5 RAM, 1 TB SSD, 27 Inch with Window 11 Pro and
+NVIDIA GeForce RTX 3050 6 GB,
+Electric Switch Points for Each
+PC
+15 Amp, 3 Socket Modular Switch Point with Copper Wiring, ISI Marked
+Bidders offering must also comply with the additional specification parameters mentioned above.
+U<l    /Consignees/Reporting Officer and Quantity
+E../S.N
+o.
+U<l
+Consignee
+Reporting/Officer
+Address
+Quantity
+Delivery
+Days
+1
+RAMGARH
+20
+45
+Interactive Panels With CPU ( 1 pieces )
+6 / 14
+
+--- PAGE 7 ---
+E ( 1  ( 2  ' %%  j J % 9:    P/Minimum 50% and 20% Local
+Content required for qualifying as Class 1 and Class 2 Local Supplier respectively)
+Bis Required
+Yes
+Technical Specifications
+As per GeM Category Specication
+Specication
+Specification
+Name
+P  Y /Bid Requirement
+Allowed Values)
+DISPLAY
+Display Type
+Anti-Glare LCD with Direct-lit LED
+Minimum Contrast Ratio
+1100 : 1, 1200 : 1, 1300 : 1, 1400 : 1, 1500 : 1, 1600 :
+1, 1700 : 1, 1800 : 1, 1900 : 1, 2000 : 1 Or higher
+Minimum Display Panel
+Size, Diagonal (in Inches)
+86, 98, 100, 105, 110 Or higher
+Minimum Display Resolution
+Horizontal x Vertical) (in
+Pixels)
+4K UHD - 3840 x 2160 Or higher
+Display Brightness (in Nits)
+400, 450, 500, 550, 600, 800, 1000 Or higher
+Minimum Panel Life (in
+Hours)
+50000 Or higher
+TOUCH SCREEN
+Touch Interface
+Touch Sensitive as well as Pen Driven
+Touch Technology
+Infrared (IR)
+Number of Touch Points (in
+Number)
+40 Or higher
+Additional Softwares
+Device Management Software
+On Site Warranty Support
+in Years)
+3 Or higher
+CPU
+Type of CPU
+Inbuilt CPU with Slot Provision for Open pluggable
+Specification (OPS)
+Number of Cores
+8 Or higher
+Memory (in GB)
+8, 16 Or higher
+SSD Storage Capacity (in
+GB)
+64 Or higher
+Provision of Slot for Open
+pluggable Specification
+OPS)
+Yes
+OPTIONAL ITEM
+Open pluggable
+Specification (OPS)
+included in scope of supply
+Yes
+Pre-Install Software (OS)
+for Open pluggable
+Specification (OPS)
+Windows
+Memory (in GB) for Open
+pluggable Specification
+OPS)
+8
+7 / 14
+
+--- PAGE 8 ---
+PORTS
+Number of Input HDMI
+Ports
+2, 3, 4 Or higher
+Number of Output HDMI
+Ports
+1 Or higher
+In-built Speakers
+Yes
+Mounting
+Wall Mount
+CONNECTIVITY
+Availability of Bluetooth
+Connectivity
+Yes. Inbuilt
+Bluetooth Version
+5.0, 5.1, 5.2, 5.3 Or higher
+Availibility of Wi-Fi
+Connectivity
+Yes. Inbuilt
+Wi-Fi Connectivity
+802.11n (2.4 or 5 GHz) Or higher
+ACCESSORIES
+Number of Electronic Pen or
+Stylus Each Panel
+2 Or higher
+Additional HDMI Cable
+2
+Specication
+Specification
+Name
+P  Y /Bid Requirement
+Allowed Values)
+Additional Specification Parameters - Interactive Panels With CPU ( 1 pieces )
+Specification Parameter
+Name
+Bid Requirement (Allowed Values)
+Minimum Specification of
+Interactive Panel
+86 inch UHD 4K (3840 x 2160) with 8GB RM & 128 GB Storage, Android 14
+or latest Operating Systems
+Bidders offering must also comply with the additional specification parameters mentioned above.
+U<l    /Consignees/Reporting Officer and Quantity
+E../S.N
+o.
+U<l
+Consignee
+Reporting/Officer
+Address
+Quantity
+Delivery
+Days
+1
+RAMGARH
+1
+45
+Ethernet Cables ( 1000 meter )
+E ( 1  ( 2  ' %%  j J % 9:    P/Minimum 50% and 20% Local
+Content required for qualifying as Class 1 and Class 2 Local Supplier respectively)
+Technical Specifications
+As per GeM Category Specication
+8 / 14
+
+--- PAGE 9 ---
+Specication
+Specification
+Name
+P  Y /Bid Requirement
+Allowed Values)
+Generic
+Description of Store
+4 Pair Twisted Copper Cable Confirming to ISO/IEC
+11801-1:2017 or latest
+Cable Category
+CAT 6
+Type of cable
+Unshielded Twisted Pair cable (UTP)
+CONDUCTOR
+Conductor Diameter with
+0.01mm Tolerance
+0.51 mm
+Jacket Material
+Outer Cable Diameter in
+mm
+5.1-6
+Sheath/ Jacket Material for
+Indoor Cable
+Fire Redartant Polyvinyl chloride (FRPVC)
+Inner sheath/ Jacket
+Material for Outdoor Cable
+N/A for Outdoor
+Outer sheath/ Jacket
+Material for Outdoor Cable
+NA for Indoor
+Armouring Material
+No Armouring
+PERFORMANCE
+Maximum Data Rate (in
+Gbps)
+1
+Additional Specification Parameters - Ethernet Cables ( 1000 meter )
+Specification Parameter
+Name
+Bid Requirement (Allowed Values)
+Manageable Network Switch
+24 Port 2 Layer Managed Switch to connect each PC with each other
+Include Installation
+Complete Installation, Laying of Cable, fitting of Switchboards, PVC Conduit
+Pipe for concealed wiring, Testing Commissioning and integration with
+existing infrastructure
+Bidders offering must also comply with the additional specification parameters mentioned above.
+U<l    /Consignees/Reporting Officer and Quantity
+E../S.N
+o.
+U<l
+Consignee
+Reporting/Officer
+Address
+Quantity
+Delivery
+Days
+1
+RAMGARH
+1000
+45
+Buyer added Bid Specific Additional Scope of Work
+9 / 14
+
+--- PAGE 10 ---
+E../S.N
+o.
+Document Title
+Description
+U% 9
+Applicable i.r.o. Items
+1
+Scope of Work
+View
+The Scope of work for Upgradation of
+the Computer Training Lab
+Entry And Mid Level Desktop
+Computer(20)
+The uploaded document only contains Buyer specific Additional Scope of Work and / or Drawings for the bid items added
+with due approval of Buyers competent authority. Buyer has certified that these additional scope and drawings are
+generalized and would not lead to any restrictive bidding.
+Special terms and conditions-Version:9 effective from 30-09-2026 for category Entry and Mid Level
+Desktop Computer
+1. 1. Category Specification / MeitY Model Technical Specification / ATC Restrictions
+The category has been created in accordance with the Model Technical Specification issued by the Ministry
+of Electronics and Information Technology (MeitY) vide letter No. W-43/4/2020-IPHW dated 19.08.2024 and
+is based on the parameters defined therein. Buyers shall not prescribe, through Buyer Added ATCs, any
+technical parameter, allowed value, particular processor, processor brand, processor manufacturer or
+other requirement which restricts or overrides the Category Specifications. Clause 2(e) of the GeM General
+Terms and Conditions (GTC) shall apply accordingly.
+2. Product Verification
+Each supplied Device shall bear a unique device serial number or other unique device identifier traceable
+to the OEM. The Buyer/Consignee shall be able to verify the authenticity of the supplied product including
+the configuration through the OEM website.
+3. Requirement of OEM Logo
+Buyers shall not prescribe a requirement for embossing, engraving, printing or affixing the OEM name/logo
+on the motherboard or any internal component.
+4. Operating System - OEM/Publisher Status
+There shall be no mandatory requirement that the OEM of the offered device should be a Microsoft Device
+Partner or hold any specific Microsoft authorisation. Where an Operating System other than Microsoft
+Windows is offered, no specific partner status or authorisation from the concerned Operating System
+publisher/provider shall be mandated.
+5. Operating System - Licensing
+Where Microsoft Windows is supplied, it shall be a genuine, legally licensed and duly activated copy of the
+Windows edition/version declared in the catalogue, and the licence shall be obtained through a licensing
+or distribution mechanism authorised by Microsoft. Where any other Operating System is supplied, it shall
+comply with the applicable licensing terms and conditions of the concerned Operating System
+publisher/provider, wherever licensing is applicable.
+6. Operating System - Verification
+Where Microsoft Windows is supplied pre-installed, the Buyer/Consignee shall be able to verify that the
+supplied Windows Operating System is genuine and duly activated through the OEM, i.e. Microsoft. A valid
+digital licence or any other licensing mechanism permitted by Microsoft for the supplied device shall be
+acceptable. Where any other Operating System is supplied, similar verification of licence authenticity
+and/or activation status shall be required only where the concerned Operating System publisher/provider
+provides a device-level or equivalent verification mechanism. Where no such verification mechanism is
+provided, this requirement shall not apply.
+7. Operating System - Applicability
+The requirements relating specifically to Microsoft Windows licensing, activation and verification shall
+apply where Microsoft Windows forms part of the contracted configuration. Where an Operating System
+other than Microsoft Windows is supplied, the applicable licensing requirements of the concerned
+Operating System publisher/provider shall be complied with, and verification of licence authenticity and/or
+activation shall be required only where such verification is supported by the concerned Operating System
+publisher/provider.
+8. Operating System-specific Certification / Compatibility
+Hardware compatibility certificate prescribed by a particular Operating System publisher/provider may be
+requested by buyers.
+10 / 14
+
+--- PAGE 11 ---
+9. USB Port Declaration / Higher Interface Standard
+Each physical USB port shall be declared only once under the highest interface capability supported by
+that port. The same physical port shall not be counted under multiple USB generations/types merely
+because of backward compatibility. A technically backward-compatible higher-generation version of a
+prescribed USB/interface standard may be offered where it meets or exceeds the functionality and
+performance of the prescribed standard and complies with all other Category requirements.
+10. Warranty
+The warranty applicable to the supplied Device shall be as specified/selected in the product and reflected
+in the resultant contract. The applicable warranty shall be verifiable through the OEM website, OEM
+customer support facility or warranty certificate/tag provided by the OEM.
+11. Scope of Installation
+Installation requirements, wherever applicable, shall be specified by the Buyer in the bid under the
+Installation, Commissioning and Testing (ICT) clause. Where installation is stipulated in the bid, the Seller
+shall be responsible for installation of the complete system and for demonstrating its satisfactory
+functioning to the Consignee or the Buyers authorised representative. In the case of Direct Purchase and
+L1 Purchase, installation of the computer system by the Seller/OEM is mandatory. Installation shall be
+limited to the supplied computer system and shall not include supply or installation of separately
+procurable software such as antivirus software, office productivity software, etc., unless such software
+forms part of the contracted scope through an appropriate GeM category.
+12. Buyer/Consignee Obligations for Installation
+Where installation is included in the resultant contract, the Buyer/Consignee shall provide reasonable
+access to the installation location and make available the necessary site infrastructure, including power
+supply, networking and other site-preparation requirements not forming part of the Seller's contractual
+scope. Necessary entry/gate passes, where required, shall be facilitated by the Buyer/Consignee.
+13. Acceptance of Supplies
+Before acceptance and generation of CRAC, the Buyer/Consignee may verify, as appropriate, that the
+supplied device conforms to the contracted specifications, configuration, quantity and warranty
+requirements and is free from apparent physical damage or defects. The supplied product shall be new,
+unused and non-refurbished. The Buyer/Consignee may verify the packaging, supplied
+accessories/documentation, installed operating system where applicable, unique device serial
+number/identifier, contracted configuration and applicable warranty.
+14. HDD/SSD Storage Retention
+Where required on account of information-security or data-retention considerations, the Buyer may
+prescribe an appropriate contractual condition under ATCs, in case of procurement via bids, regarding
+retention of storage media such as HDDs/SSDs used in the supplied device.
+15. Availability of Monitor
+Supply of the monitor shall be governed by the applicable Category parameter relating to "Availability of
+monitor". Any specifications or requirements relating to the monitor shall apply only where a monitor
+forms part of the contracted configuration.
+16. Configuration Alteration - Seller
+The configuration supplied shall conform to the configuration offered in the catalogue and resultant
+contract and shall be supported/authorised by the OEM. The Seller shall not make any alteration or
+substitution of components which results in deviation from the contracted configuration or affects OEM
+warranty/support. The machine should be delivered to the Consignee in its original, factory-approved
+configuration.
+17. Service Escalation Matrix
+The Seller shall provide appropriate contact details and an escalation matrix for warranty/service support
+to the Buyer/Consignee at the time of delivery.
+E I      n/Buyer Added Bid Specific Terms and Conditions
+1. OEM
+IMPORTED PRODUCTS: In case of imported products, OEM or Authorized Seller of OEM should have a
+registered office in India to provide after sales service support in India. The certificate to this effect should
+be submitted.
+11 / 14
+
+--- PAGE 12 ---
+2. Certificates
+Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the
+Bid document, ATC and Corrigendum if any.
+3. Buyer Added Bid Specific ATC
+Buyer Added text based ATC clauses
+1. Scope of Supply
+The bidder shall supply, install, test and commission all items required for complete upgradation of the Co
+mputer Training Lab as per the bid and technical specifications. The work shall include all accessories, con
+nectors, mounting hardware, cabling, configuration, software installation and commissioning.
+2.  Product Condition
+All equipment shall be brand new, unused, latest available model and manufactured not earlier than 12 m
+onths from the date of supply.
+3.  Installation & Commissioning
+The bidder shall complete installation, testing, commissioning and demonstration at the consignee locatio
+n without any additional cost.
+4. Service Support
+Any warranty complaint shall be attended within 24 hours and resolved within 72 hours. If repair is not co
+mpleted within this period, equivalent standby equipment shall be provided.
+5. Cabling Work
+All LAN and electrical cabling shall be neatly routed through PVC conduits/trunking with proper labeling an
+d termination.
+6. Products of Chinese origin shall not be accepted. The bidder shall upload a declaration confirming that n
+one of the quoted items are of chinese origin.
+7. The bidder must upload the detailed technical datasheet/ brochure of each quoted items alognwith the b
+id. The datasheet shall clearly indicate the make, model, complete technical specifications,product descrip
+tion, features, dimensions (if applicable), warranty details and compliance with the buyer's technical specif
+ications.
+8.  The bidder/ OEM shall have an authorized service Centre within 50 km of the Buyer's address mentione
+d in the bid.  Documentary proof of the service Centre address shall be submitted with the bid.  The buyer
+reserves the right to verify the same.
+4. Buyer Added Bid Specific ATC
+Buyer uploaded ATC document Click here to view the file.
+Disclaimer
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+12 / 14
+
+--- PAGE 13 ---
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+13 / 14
+
+--- PAGE 14 ---
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+1  %    /This Bid is also governed by the General Terms and Conditions
+1   26  % J               9   J
+J           
+6 9     J               <
+X :         %   /In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+Thank You---
+14 / 14
