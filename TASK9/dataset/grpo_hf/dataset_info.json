@@ -1,0 +1,47 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "prompt": {
+      "feature": {
+        "role": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "content": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    },
+    "target": {
+      "tender_number": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "bid_end_date": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "emd_amount": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "organisation": {
+        "dtype": "string",
+        "_type": "Value"
+      }
+    },
+    "tender_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "example_id": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}
