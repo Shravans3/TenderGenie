@@ -4,6 +4,9 @@ from pathlib import Path
 import pymupdf
 
 
+MIN_TEXT_CHARACTERS = 20
+
+
 def create_inventory(pdf_folder: Path, output_file: Path) -> None:
 
     pdf_files = sorted(pdf_folder.iterdir())
@@ -19,13 +22,14 @@ def create_inventory(pdf_folder: Path, output_file: Path) -> None:
                 with pymupdf.open(pdf_file) as document:
 
                     for page_number, page in enumerate(document, start=1):
+                        page_text = page.get_text().strip()
 
                         record: dict[str, str | int | float | bool] = {
                             "file": pdf_file.name,
                             "page": page_number,
                             "width": round(page.rect.width, 2),
                             "height": round(page.rect.height, 2),
-                            "has_text_layer": bool(page.get_text().strip()),
+                            "has_text_layer": len(page_text) >= MIN_TEXT_CHARACTERS,
                         }
 
                         output.write(
@@ -36,6 +40,15 @@ def create_inventory(pdf_folder: Path, output_file: Path) -> None:
 
             except Exception as error:
                 print(f"Error processing {pdf_file.name}: {error}")
+                error_message = str(error).replace(
+                    str(pdf_file).replace("\\", "\\\\"), pdf_file.name
+                )
+                error_message = error_message.replace(str(pdf_file), pdf_file.name)
+                error_record: dict[str, str] = {
+                    "file": pdf_file.name,
+                    "error": f"{type(error).__name__}: {error_message}",
+                }
+                output.write(json.dumps(error_record, ensure_ascii=False) + "\n")
 
     print(f"\nInventory saved at: {output_file}")
 

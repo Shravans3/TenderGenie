@@ -1,191 +1,162 @@
-
-# TASK 3: Serve FashionMNIST CNN model using FastAPI
-
-# 1. Import required libraries
 import io
 import os
-from pathlib import Path
+import secrets
+import warnings
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 import torch
-import torch.nn as nn
-
+from fastapi import Depends, FastAPI, File, Header, HTTPException, UploadFile
 from PIL import Image, UnidentifiedImageError
+from pydantic import BaseModel
 from torchvision import transforms
 
-from fastapi import FastAPI, UploadFile, File, HTTPException
-from pydantic import BaseModel
+from fashion_model import CLASS_NAMES, REJECT_CLASS_INDEX, FashionCNN
+from fashion_preprocessing import preprocess_image
 
 
-# 2. Configure device and model path
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-
-# Find the model checkpoint saved in TASK2
-CHECKPOINT_PATH = Path(
-    os.getenv("MODEL_PATH", "/models/best_model.pth")
+DEFAULT_CHECKPOINT_PATH = (
+    Path(__file__).resolve().parent.parent / "TASK2" / "checkpoints" / "best_model.pth"
 )
+CHECKPOINT_PATH = Path(os.getenv("MODEL_PATH", str(DEFAULT_CHECKPOINT_PATH)))
+API_KEY = os.getenv("API_KEY", "")
+MAX_UPLOAD_BYTES = 10 * 1024 * 1024
+MAX_IMAGE_PIXELS = 20_000_000
+tensor_transform = transforms.ToTensor()
+model: FashionCNN | None = None
 
 
-# 3. Define the same CNN architecture used in Task 2
-class FashionCNN(nn.Module):
-
-    def __init__(self):
-        super().__init__()
-
-        # CNN feature extraction layers
-        self.features = nn.Sequential(
-            nn.Conv2d(1, 16, kernel_size=3, padding=1),
-            nn.ReLU(),
-            nn.MaxPool2d(2),
-
-            nn.Conv2d(16, 32, kernel_size=3, padding=1),
-            nn.ReLU(),
-            nn.MaxPool2d(2)
-        )
-
-        # Classification layers
-        self.classifier = nn.Sequential(
-            nn.Flatten(),
-            nn.Linear(32 * 7 * 7, 128),
-            nn.ReLU(),
-            nn.Linear(128, 10)
-        )
-
-    def forward(self, x):
-        x = self.features(x)
-        x = self.classifier(x)
-        return x
-
-
-# 4. FashionMNIST class names
-class_names = [
-    "T-shirt/top",
-    "Trouser",
-    "Pullover",
-    "Dress",
-    "Coat",
-    "Sandal",
-    "Shirt",
-    "Sneaker",
-    "Bag",
-    "Ankle boot"
-]
-
-
-# 5. Transform uploaded images into model input format
-transform = transforms.Compose([
-    transforms.Resize((28, 28)),
-    transforms.ToTensor()
-])
-
-
-# 6. Create a variable to store the loaded model
-model = None
-
-
-# 7. Load model once when the API starts
 @asynccontextmanager
-async def lifespan(app: FastAPI):
+async def lifespan(_: FastAPI):
     global model
 
-    if not CHECKPOINT_PATH.exists():
-        raise FileNotFoundError(
-            f"Model checkpoint not found: {CHECKPOINT_PATH}"
-        )
+    if not CHECKPOINT_PATH.is_file():
+        raise FileNotFoundError(f"Model checkpoint not found: {CHECKPOINT_PATH}")
 
-    # Create the model
-    model = FashionCNN().to(device)
-
-    # Load trained weights
     checkpoint = torch.load(
         CHECKPOINT_PATH,
         map_location=device,
-        weights_only=True
+        weights_only=True,
     )
-
+    model = FashionCNN().to(device)
     model.load_state_dict(checkpoint["model_state_dict"])
-
-    # Set model to evaluation mode
     model.eval()
-
-    print("FashionMNIST model loaded successfully!")
+    print("FashionMNIST model loaded successfully.")
 
     yield
 
-    # Clear model when API shuts down
     model = None
 
 
-# 8. Create FastAPI application
 app = FastAPI(
     title="FashionMNIST Prediction API",
     description="Upload a clothing image to predict its category.",
-    lifespan=lifespan
+    lifespan=lifespan,
 )
 
 
-# 9. Define response format using Pydantic
 class PredictionResponse(BaseModel):
     label: str
     confidence: float
+    accepted: bool
 
 
-# 10. Create POST endpoint for image prediction
-@app.post("/predict", response_model=PredictionResponse)
-async def predict(file: UploadFile = File(...)):
-
-    if model is None:
+def verify_api_key(
+    x_api_key: str | None = Header(default=None, alias="X-API-Key"),
+) -> None:
+    if not API_KEY:
         raise HTTPException(
             status_code=503,
-            detail="Model is not loaded."
+            detail="Prediction API key is not configured.",
         )
+    if x_api_key is None or not secrets.compare_digest(
+        x_api_key.encode("utf-8"),
+        API_KEY.encode("utf-8"),
+    ):
+        raise HTTPException(status_code=401, detail="Invalid or missing API key.")
 
-    # Check whether the uploaded file is an image
+
+@app.get("/health")
+def health() -> dict[str, str]:
+    if not API_KEY:
+        raise HTTPException(
+            status_code=503,
+            detail="Prediction API key is not configured.",
+        )
+    if model is None:
+        raise HTTPException(status_code=503, detail="Model is not loaded.")
+    return {"status": "ok"}
+
+
+def _image_tensor(contents: bytes) -> torch.Tensor:
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter("error", Image.DecompressionBombWarning)
+            with Image.open(io.BytesIO(contents)) as image:
+                if image.width * image.height > MAX_IMAGE_PIXELS:
+                    raise HTTPException(
+                        status_code=413,
+                        detail="Image exceeds the maximum pixel limit.",
+                    )
+                image.verify()
+
+            with Image.open(io.BytesIO(contents)) as image:
+                if image.width * image.height > MAX_IMAGE_PIXELS:
+                    raise HTTPException(
+                        status_code=413,
+                        detail="Image exceeds the maximum pixel limit.",
+                    )
+                prepared_image = preprocess_image(image)
+
+    except HTTPException:
+        raise
+    except (Image.DecompressionBombWarning, Image.DecompressionBombError) as error:
+        raise HTTPException(
+            status_code=413,
+            detail="Image exceeds the maximum pixel limit.",
+        ) from error
+    except (SyntaxError, UnidentifiedImageError, OSError, ValueError) as error:
+        raise HTTPException(status_code=400, detail="Invalid image file.") from error
+
+    return tensor_transform(prepared_image).unsqueeze(0).to(device)
+
+
+@app.post(
+    "/predict",
+    response_model=PredictionResponse,
+    dependencies=[Depends(verify_api_key)],
+)
+def predict(file: UploadFile = File(...)) -> PredictionResponse:
+    if model is None:
+        raise HTTPException(status_code=503, detail="Model is not loaded.")
+
     if not file.content_type or not file.content_type.startswith("image/"):
         raise HTTPException(
             status_code=400,
-            detail="Uploaded file must be an image."
+            detail="Uploaded file must be an image.",
         )
-
-    # Read uploaded image data
-    contents = await file.read()
-    await file.close()
 
     try:
-        # Verify that the uploaded file is a valid image
-        image = Image.open(io.BytesIO(contents))
-        image.verify()
+        contents = file.file.read(MAX_UPLOAD_BYTES + 1)
+    finally:
+        file.file.close()
 
-        # Reopen image and convert it to grayscale
-        image = Image.open(io.BytesIO(contents)).convert("L")
-
-    except (UnidentifiedImageError, OSError, ValueError):
+    if len(contents) > MAX_UPLOAD_BYTES:
         raise HTTPException(
-            status_code=400,
-            detail="Invalid image file."
+            status_code=413,
+            detail="Uploaded file exceeds the maximum size.",
         )
 
-    # Apply transformations and add batch dimension
-    image_tensor = transform(image).unsqueeze(0).to(device)
+    image_tensor = _image_tensor(contents)
+    with torch.inference_mode():
+        logits = model(image_tensor)
+        probabilities = torch.softmax(logits, dim=1)
+        confidence, predicted_class = torch.max(probabilities, dim=1)
 
-    # Generate prediction without calculating gradients
-    with torch.no_grad():
-        outputs = model(image_tensor)
-
-        # Convert model outputs into probabilities
-        probabilities = torch.softmax(outputs, dim=1)
-
-        # Find the class with the highest probability
-        confidence, predicted_class = torch.max(
-            probabilities, dim=1
-        )
-
-    # Get predicted label and confidence
-    label = class_names[predicted_class.item()]
-    confidence_value = confidence.item()
-
-    # Return prediction as JSON
-    return {
-        "label": label,
-        "confidence": round(confidence_value, 4)
-    }
+    class_index = int(predicted_class.item())
+    return PredictionResponse(
+        label=CLASS_NAMES[class_index],
+        confidence=round(float(confidence.item()), 4),
+        accepted=class_index != REJECT_CLASS_INDEX,
+    )

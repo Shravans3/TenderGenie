@@ -1,0 +1,20 @@
+tender_id,page,task,fields_checked,fields_matched,field_accuracy,prompt_echo,critical_value_errors
+T001,page_001,markdown,6,1,0.166667,no,"email(s) absent from source: amruta.hermlr@gov.in, jain.sunil.mrm@gov.in"
+T001,page_001,question_answer,6,2,0.333333,no,"email(s) absent from source: amruta.hermlr@gov.in, jain.sunil.mrm@gov.in"
+T001,page_002,markdown,4,0,0.000000,yes,
+T001,page_002,question_answer,4,0,0.000000,yes,
+T001,page_003,markdown,0,0,,yes,
+T001,page_003,question_answer,0,0,,yes,
+T001,page_004,markdown,0,0,,yes,
+T001,page_004,question_answer,0,0,,yes,
+T001,page_005,markdown,0,0,,yes,
+T001,page_005,question_answer,0,0,,yes,
+T001,page_006,markdown,0,0,,no,
+T001,page_006,question_answer,0,0,,no,
+T001,page_007,markdown,0,0,,no,
+T001,page_007,question_answer,0,0,,yes,
+T001,page_008,markdown,0,0,,no,
+T001,page_008,question_answer,0,0,,yes,"date/amount/number token(s) absent from source: 2, 3, 5, 7"
+T002,page_001,markdown,5,0,0.000000,no,
+T002,page_001,question_answer,5,1,0.200000,no,
+T002,page_002,markdown,3,0,0.000000,no,

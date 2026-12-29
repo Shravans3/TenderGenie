@@ -1,8 +1,7 @@
-
-.venv/
-venv/
-__pycache__/
-*.pyc
-.git/
-.pytest_cache/
-TASK2/checkpoints/
+**
+!TASK3/
+!TASK3/main3.py
+!TASK4/
+!TASK4/requirements.txt
+!fashion_model.py
+!fashion_preprocessing.py
