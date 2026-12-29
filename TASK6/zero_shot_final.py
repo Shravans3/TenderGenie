@@ -95,6 +95,12 @@ EMAIL_PATTERN = re.compile(
     r"\b[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\b",
     re.IGNORECASE,
 )
+DATE_COMPONENT_PATTERN = re.compile(
+    r"(?<!\d)(\d{1,2})\s*[-/.]\s*(\d{1,2})\s*[-/.]\s*(\d{2,4})(?!\d)"
+)
+TIME_COMPONENT_PATTERN = re.compile(
+    r"(?<!\d)(\d{1,2})\s*:\s*(\d{2})(?:\s*:\s*(\d{2}))?(?!\d)"
+)
 
 
 class OCRUnavailableError(RuntimeError):
@@ -242,6 +248,20 @@ def canonical_tokens(value):
     return re.findall(r"[a-z]+|\d+(?:\.\d+)?", normalized)
 
 
+def critical_number_tokens(value):
+    tokens = set()
+    for token in canonical_tokens(value):
+        if not any(character.isdigit() for character in token):
+            continue
+        tokens.add(str(int(token)) if token.isdigit() else token)
+    for pattern in (DATE_COMPONENT_PATTERN, TIME_COMPONENT_PATTERN):
+        for match in pattern.finditer(value):
+            parts = [str(int(part)) for part in match.groups() if part]
+            tokens.update(parts)
+            tokens.add("".join(parts))
+    return tokens
+
+
 def critical_value_errors(generated_text, source_text):
     if not source_text:
         return []
@@ -256,14 +276,8 @@ def critical_value_errors(generated_text, source_text):
     if unknown_emails:
         errors.append("email(s) absent from source: " + ", ".join(unknown_emails))
 
-    source_numbers = {
-        token for token in canonical_tokens(source_text)
-        if any(character.isdigit() for character in token)
-    }
-    generated_numbers = {
-        token for token in canonical_tokens(generated_text)
-        if any(character.isdigit() for character in token)
-    }
+    source_numbers = critical_number_tokens(source_text)
+    generated_numbers = critical_number_tokens(generated_text)
     unknown_numbers = sorted(generated_numbers - source_numbers)
     if unknown_numbers:
         errors.append(
@@ -385,7 +399,7 @@ def build_run_key(
         "device": str(device),
         "prompts": prompts,
         "generation_options": options,
-        "validation_version": 1,
+        "validation_version": 2,
         "inputs": input_fingerprints,
     }
     encoded = json.dumps(
@@ -807,7 +821,7 @@ def run_experiment(args):
                 output_path = (
                     outputs_dir / f"{tender_id}_{page_name}_{task_name}.md"
                     if status == "success"
-                    else rejected_dir / f"{tender_id}_{page_name}_{task_name}_attempt_{attempt}.txt"
+                    else rejected_dir / f"{tender_id}_{page_name}_{task_name}_attempt_{attempt}.md"
                 )
                 output_path.parent.mkdir(parents=True, exist_ok=True)
                 output_path.write_text(output_text, encoding="utf-8")
@@ -845,10 +859,14 @@ def run_experiment(args):
                         "field_evaluation": field_result,
                     })
                     save_json(results_path, results)
-                    print(f"{task_name} accepted in {elapsed:.2f}s")
+                    print(
+                        f"{task_name} accepted in {elapsed:.2f}s; "
+                        f"saved to {output_path}"
+                    )
                 else:
                     print(
-                        f"{task_name} rejected: " + "; ".join(errors)
+                        f"{task_name} rejected; saved to {output_path}: "
+                        + "; ".join(errors)
                     )
 
                 write_summary(

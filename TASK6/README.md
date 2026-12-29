@@ -37,7 +37,9 @@ Per-task metrics include elapsed time, CUDA peak allocated memory, and exact
 field-level matches against the validated Task 5 question answers for that
 page. Email and numeric values are checked against the PDF/OCR text. A run
 summary reports timing averages only after all planned tasks succeed; rejected
-or incomplete tasks keep it explicitly incomplete.
+or incomplete tasks keep it explicitly incomplete. Every generated response
+is saved: validated responses go under `outputs/`, and responses that need
+review go under `rejected/` with validation reasons recorded in `metrics.csv`.
 
 Score the existing partial outputs without loading the model:
 

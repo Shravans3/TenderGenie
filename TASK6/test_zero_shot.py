@@ -68,6 +68,28 @@ class Task6RegressionTests(unittest.TestCase):
         self.assertTrue(any("email(s) absent" in error for error in errors))
         self.assertTrue(any("number token(s) absent" in error for error in errors))
 
+    def test_validator_accepts_date_components_with_spaced_separators(self):
+        source = (
+            "Bid End Date: 04-12-2026; Bid Opening: 05-12-2026; "
+            "Document Date: 06-11-2026"
+        )
+        generated = (
+            "Bid End Date: 04 / 12 / 2026; Bid Opening: 05 / 12 / 2026; "
+            "Document Date: 06 / 11 / 2026"
+        )
+
+        errors = output_validation_errors(generated, source)
+
+        self.assertFalse(any("number token(s) absent" in e for e in errors))
+
+    def test_validator_still_rejects_an_unsupported_date_year(self):
+        errors = output_validation_errors(
+            "Bid End Date: 04 / 12 / 2009",
+            "Bid End Date: 04-12-2026",
+        )
+
+        self.assertTrue(any("2009" in error for error in errors))
+
     def test_field_accuracy_requires_answer_and_correct_field_label(self):
         gold = [{
             "question": "What is the bid end date and time?",
